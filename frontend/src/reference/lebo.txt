@@ -1,0 +1,87 @@
+# Sexual Reproduction in Flowering Plants
+Flower|Stamens bear pollen-producing anthers; the pistil contains stigma, style and ovary. Ovules develop within the ovary.
+Before fertilisation|Meiosis produces microspores and megaspores. Pollen transfers to stigma, then the pollen tube delivers two male gametes.|One microspore mother cell → 4 microspores. Typical mature embryo sac: 7 cells, 8 nuclei.
+Pollination|Autogamy occurs within a flower; geitonogamy between flowers of one plant; xenogamy between different plants of the same species.|Geitonogamy needs pollen transfer but is genetically self-pollination.
+Double fertilisation|One male gamete fuses with the egg; the other fuses with the two polar nuclei in the usual embryo sac.|Syngamy: n+n = 2n zygote; triple fusion: n+n+n = 3n primary endosperm nucleus
+After fertilisation|The zygote forms the embryo and endosperm usually nourishes it. Integuments form seed coats.|Ovule → seed; ovary → fruit; ovary wall → pericarp
+Apomixis and polyembryony|Apomixis produces seeds without fertilisation. Polyembryony means multiple embryos within one seed.|Do not confuse apomixis with parthenocarpy, fruit formation without fertilisation.
+# Human Reproduction
+Male reproductive system|Seminiferous tubules produce sperm. Sertoli cells support developing germ cells; Leydig cells secrete androgens.|LH → Leydig cells; FSH → Sertoli cells
+Female reproductive system|Ovaries produce oocytes and hormones. Uterine tubes transport the oocyte; the uterine endometrium supports implantation.|Infundibulum → ampulla → isthmus → uterus
+Gametogenesis|Meiotic divisions in oogenesis are unequal. Primary oocytes arrest in prophase I; the ovulated secondary oocyte arrests in metaphase II.|One primary spermatocyte → 4 spermatids. One primary oocyte → 1 functional ovum after meiosis completes.
+Menstrual cycle|FSH supports follicular growth; rising oestrogen helps trigger the LH surge. The corpus luteum produces progesterone after ovulation.|In a textbook 28-day cycle ovulation is near day 14, not a universal fixed date.
+Fertilisation and implantation|Fertilisation usually occurs near the ampullary–isthmic junction. Cleavage produces a morula, then a blastocyst that implants in endometrium.|Trophoblast contributes to placenta; inner cell mass forms embryo.
+Pregnancy|The placenta exchanges gases, nutrients and wastes and produces hormones. Early hCG supports the corpus luteum.|Placental hormones include hCG, hPL, oestrogens and progestogens.
+Parturition and lactation|Oxytocin reinforces uterine contractions through positive feedback and causes milk ejection. Prolactin stimulates milk production.|Colostrum provides passive immunity, especially secretory IgA.
+# Reproductive Health
+Reproductive well-being|Reproductive health includes physical, emotional and social well-being. Education, preventive care and access to services support it.
+Contraception|Barrier methods limit sperm entry; hormonal methods can suppress ovulation; copper IUDs impair sperm function.|Condoms also lower the risk of many sexually transmitted infections.
+Medical termination of pregnancy|Termination ends an established pregnancy, unlike contraception. Safety depends on qualified care and gestational timing.
+Sexually transmitted infections|Bacterial examples include gonorrhoea and syphilis. HIV, genital herpes and hepatitis B are viral. Infection may be asymptomatic.
+Infertility and assisted reproduction|Distinguish methods by where fertilisation occurs and what is transferred.|IVF: fertilisation outside body; ZIFT: early embryo into tube; IUT: later embryo into uterus; ICSI: sperm injected into oocyte
+# Principles of Inheritance and Variation
+Mendel’s approach|True-breeding parents and large offspring counts reveal segregation. A test cross uses a homozygous recessive partner.
+One-gene inheritance|Each gamete receives one allele. Dominance changes the visible phenotype, not allele segregation.|Aa × Aa → 1 AA : 2 Aa : 1 aa; complete dominance phenotype 3:1; Aa × aa → 1:1
+Non-Mendelian expression|Incomplete dominance produces an intermediate heterozygote; codominance expresses both alleles.|Incomplete dominance F₂ phenotype 1:2:1. ABO: Iᴬ and Iᴮ codominant, both dominant over i.
+Two-gene inheritance|Multiply independent probabilities. Classical ratios assume independent assortment, complete dominance and equal viability.|AaBb × AaBb phenotype 9:3:3:1; AaBb × aabb test cross 1:1:1:1
+Chromosomes and linkage|Genes on the same chromosome tend to travel together. Crossing over generates recombinant combinations.|Recombination % = 100 × recombinants / total offspring; 1% ≈ 1 cM for close loci; observed maximum 50%
+Sex determination|In humans the sperm contributes X or Y. In birds the female is heterogametic.|Human XX/XY; bird ZZ/ZW; honeybee unfertilised eggs normally yield haploid males.
+Mutation|A substitution can change one codon. Coding-region insertions or deletions not divisible by three shift the reading frame.|Sickle-cell β-globin: glutamate → valine; coding DNA GAG → GTG
+Genetic disorders|Distinguish single-gene inheritance from abnormal chromosome number. X-linked alleles do not pass directly from father to son.|Down syndrome: trisomy 21; Turner: 45,X; Klinefelter: 47,XXY
+# Molecular Basis of Inheritance
+DNA structure|Antiparallel strands pair through hydrogen bonds. Count base pairs, not individual nucleotides, for duplex length.|A–T: 2 bonds; G–C: 3. B-DNA textbook approximation: 0.34 nm/bp, 10 bp/turn, pitch 3.4 nm.
+Genetic material evidence|Griffith demonstrated transformation. Avery and colleagues linked it to DNA; Hershey and Chase distinguished phage DNA from protein.|³²P labels DNA; ³⁵S labels sulfur-containing proteins.
+RNA world|RNA stores information and some RNA catalyses reactions. DNA’s greater stability favours long-term storage.
+Replication|Each daughter duplex contains one old and one new strand. DNA polymerase extends 5′→3′, producing lagging-strand fragments.|Meselson–Stahl after transfer to light nitrogen: generation 1 all hybrid; generation 2 half hybrid and half light.
+Transcription|RNA polymerase reads template DNA 3′→5′. RNA resembles the coding strand with U replacing T.|Eukaryotic pre-mRNA processing: capping, splicing and polyadenylation
+Genetic code|Each codon has three bases. Degeneracy means several codons can encode one amino acid, not that one codon normally means several amino acids.|4³ = 64 codons: 61 sense + 3 stop. AUG: usual start; UAA, UAG, UGA: stop
+Translation|Ribosomes read mRNA 5′→3′. Charged tRNAs supply amino acids; the stop codon recruits a release factor.|For n amino acids: n−1 peptide bonds; coding region with one stop = 3(n+1) nucleotides, excluding UTRs
+Lac operon|Without inducer, repressor binds operator. Allolactose relieves repression; strongest transcription occurs with lactose present and low glucose.|lacZ: β-galactosidase; lacY: permease; lacA: transacetylase
+Human Genome Project|Genome mapping and sequencing distinguish sequence length from protein-coding gene count. Most DNA does not encode protein.|Haploid human genome ≈ 3.2 × 10⁹ base pairs
+DNA fingerprinting|Variable repeat counts at polymorphic loci distinguish most individuals. Conventional profiling generally cannot distinguish identical twins.
+# Evolution
+Origin of life|Chemical evolution proposes that organic precursors preceded cellular life. Miller’s experiment produced organic molecules, not living cells.
+Common descent|Evolution changes inherited characteristics in populations across generations. Natural selection acts on heritable variation.
+Evidence|Fossils record change; homologous organs reflect shared origin, while analogous functions can arise independently.|Vertebrate forelimbs: divergent evolution; bird and insect wings as flight organs: convergent evolution
+Adaptive radiation|One ancestral lineage diversifies into forms occupying different niches. Darwin’s finches are a classic example.
+Selection|Directional selection shifts a mean, stabilising selection favours intermediates and disruptive selection favours extremes.
+Evolutionary mechanisms|Mutation introduces alleles, gene flow moves them and genetic drift changes frequencies randomly, especially in small populations.|Founder effect and bottlenecks are examples of drift.
+Hardy–Weinberg principle|For two alleles in a large randomly mating population without selection, mutation or migration, genotype frequencies remain stable.|p+q = 1; p²+2pq+q² = 1. Recessive phenotype frequency q² = 0.04 ⇒ q = 0.2, carriers = 0.32.
+Evolutionary history|The fossil record documents branching lineages, extinctions and radiations. Evolution is not a ladder toward a predetermined goal.
+Human evolution|Humans and living apes share ancestors. Bipedalism preceded the major increase in brain size in hominin evolution.
+# Human Health and Disease
+Infectious diseases|Separate causative organism from vector and diagnostic clue.|Malaria: Plasmodium, female Anopheles; typhoid: Salmonella Typhi; filariasis: Wuchereria; common cold: rhinoviruses
+Immunity|Innate defences act broadly. Adaptive responses are specific and generate memory. B cells produce antibody-secreting plasma cells; T cells coordinate or kill.|Vaccination: active immunity; transferred antibodies: passive immunity. IgE is associated with allergy.
+HIV and AIDS|HIV is a retrovirus that progressively impairs CD4 helper T-cell function. AIDS is an advanced stage of infection.|Transmission includes sexual contact, infected blood and parent-to-child routes, not ordinary social contact.
+Cancer|Malignant cells invade tissues and may spread by metastasis. Benign tumours remain localised.|Loss of normal growth regulation and contact inhibition favours uncontrolled division.
+Substance dependence|Tolerance means a reduced response to the same dose. Dependence can cause withdrawal when use stops. Prevention and timely support matter.
+# Microbes in Human Welfare
+Household products|Lactic acid bacteria convert milk sugars into acid, helping curd formation. Yeast releases CO₂ that raises bread dough.|Saccharomyces cerevisiae: baker’s and brewer’s yeast
+Industrial products|Associate the organism with the product rather than memorising unrelated lists.|Aspergillus niger: citric acid; Acetobacter aceti: acetic acid; Penicillium: penicillin; Monascus purpureus: statins
+Sewage treatment|Primary treatment removes solids physically. Secondary microbial flocs consume organic matter and lower biochemical oxygen demand.|Higher BOD usually indicates more biodegradable organic pollution.
+Biogas|Anaerobic microbial communities break down waste. Methanogens such as Methanobacterium contribute methane.|Biogas mainly contains CH₄ and CO₂.
+Biocontrol|Natural enemies or microbial products can suppress pests. Bacillus thuringiensis targets susceptible insects; Trichoderma can suppress plant pathogens.
+Biofertilisers|Rhizobium fixes nitrogen in legume nodules. Cyanobacteria contribute nitrogen to paddy fields; mycorrhizae improve phosphate uptake.
+# Biotechnology: Principles and Processes
+Principles|Genetic engineering changes inherited information; controlled production systems support consistent manufacture of biological products.
+Recombinant DNA tools|Restriction enzymes recognise specific sequences, ligase joins DNA and vectors carry inserts. An origin permits replication; markers aid selection.|In agarose electrophoresis negatively charged DNA moves toward the positive electrode. Smaller linear fragments usually travel farther.
+Processes|Distinguish amplification, expression and purification. Downstream processing separates and verifies the product.|Ideal PCR amplification: N = N₀ × 2ⁿ after n cycles, assuming perfect doubling
+# Biotechnology and Its Applications
+Agriculture|Bt proteins protect against particular susceptible insects. RNA interference reduces expression through sequence-specific RNA silencing.
+Medicine|Recombinant insulin supplies human insulin chains. Molecular diagnostics detect specific nucleic acids; immunoassays use antigen–antibody recognition.|Mature insulin has A and B chains joined by disulfide bonds; C-peptide is removed from proinsulin.
+Transgenic animals|Introduced genes can help study gene function, model disease and assess biological products. A transgenic organism is not necessarily a clone.
+Ethics|Biosafety assessment considers risks to people and ecosystems. Biopiracy concerns unauthorised use of biological resources or traditional knowledge.
+# Organisms and Populations
+Population attributes|Density changes through births, deaths, immigration and emigration. Age structure helps predict expansion or decline.|Nnext = N + births + immigration − deaths − emigration
+Population growth|Unlimited resources give a J-shaped curve. Limited resources produce logistic growth toward carrying capacity K.|Exponential: dN/dt = rN, Nₜ = N₀ exp(rt); logistic: dN/dt = rN(1−N/K), fastest at K/2 for r > 0
+Interactions|Assign signs from the effect on each partner, not from physical proximity.|Mutualism +/+; competition −/−; predation or parasitism +/−; commensalism +/0; amensalism −/0
+# Ecosystem
+Structure and function|Producers capture energy, consumers transfer it and decomposers recycle nutrients. Energy flow is directional; matter cycles.
+Productivity|Gross primary productivity includes all producer fixation. Subtract producer respiration to find biomass production available for growth and consumers.|NPP = GPP − R; common units g m⁻² yr⁻¹
+Decomposition|Detritus undergoes fragmentation, leaching, catabolism, humification and mineralisation. Warm, moist, oxygenated conditions generally accelerate decay.
+Energy flow|Only part of one trophic level’s production reaches the next. The ten-percent rule is a textbook approximation.|After n transfers: Eₙ ≈ E₀(0.1)ⁿ if each transfer is 10% efficient
+Ecological pyramids|Energy pyramids are always upright. Standing biomass can be inverted in aquatic systems because producers turn over rapidly.
+# Biodiversity and Conservation
+Biodiversity|Distinguish genetic, species and ecosystem diversity. Species richness generally increases toward the equator and with sampled area.|Species–area relation: S = CAᶻ; log S = log C + Z log A. Z is the log–log slope.
+Biodiversity loss|Habitat loss and fragmentation, overexploitation, invasive species and coextinctions are major drivers of species loss.
+Conservation|In situ methods protect species in their habitat; ex situ methods maintain them outside it.|In situ: biosphere reserves, national parks, sacred groves. Ex situ: botanical gardens, seed banks, cryopreservation.

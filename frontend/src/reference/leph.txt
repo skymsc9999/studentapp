@@ -1,0 +1,133 @@
+# Electric Charges and Fields
+Electrostatics|Stationary charges create electric fields. Choose the source charge and observation point separately.|In vacuum k = 1/(4πε₀) ≈ 9 × 10⁹ N m²/C²
+Charge|Like signs repel and opposite signs attract. Electron transfer charges ordinary objects.|Electron charge = −1.602 × 10⁻¹⁹ C
+Conductors and insulators|Free carriers redistribute in conductors. Insulators can polarise without free charge flow.
+Charge properties|Charge adds algebraically, is conserved in isolation and occurs in integral units for ordinary bodies.|q = ne, n an integer
+Coulomb’s law|The force between stationary point charges acts along their separation.|Magnitude F = k|q₁q₂|/r² in vacuum
+Multiple charges|Calculate each pairwise force independently, then add vectors.|Fnet = ΣFᵢ
+Electric field|Direction is the force direction on a positive test charge. Negative charges accelerate oppositely.|E = F/q₀; point source E = kQ r̂/r²
+Field lines|Tangents show field direction; closer spacing indicates stronger fields. Electrostatic lines never cross or form closed loops.
+Electric flux|Measure θ from the surface normal, not the surface.|Φ = ∫E · dA; uniform field through flat area: EA cos θ
+Electric dipole|Dipole moment points from negative to positive. For separation d, p = qd.|Far field magnitudes: Eaxial = 2kp/r³; Eequatorial = kp/r³
+Dipole in uniform field|Net force vanishes but torque tends to align the dipole.|τ = p × E; U = −pE cos θ
+Continuous charge|Choose length, area or volume density according to source geometry.|dq = λ dl, σ dA or ρ dV
+Gauss’s law|Only enclosed charge sets net outward flux. External charges may still contribute to local field.|∮E · dA = Qinside/ε₀
+Gaussian symmetry|Use cylindrical symmetry for lines, planar for sheets and spherical for shells.|Infinite line: E = λ/(2πε₀r); infinite nonconducting sheet: E = σ/(2ε₀); uniform spherical shell: Einside = 0
+# Electrostatic Potential and Capacitance
+Potential versus field|Potential is scalar; field is vector. Zero field does not imply zero potential.|E = −∇V
+Potential difference|Work by the electric field reduces potential energy.|VB−VA = −∫A→B E · dl; Wfield = q(VA−VB)
+Point charge|Choose zero potential at infinity and keep the sign of Q.|V = kQ/r
+Dipole potential|The equatorial plane is at zero potential even though its field is nonzero.|For r much larger than separation, V ≈ kp cos θ/r²
+Several charges|Add signed potentials directly without resolving components.|V = kΣ(qᵢ/rᵢ)
+Equipotentials|The field is normal to equipotential surfaces. Moving along one requires no electrostatic work.|ΔV = 0 ⇒ Wfield = 0
+Assembly energy|Count each distinct charge pair once.|U = kΣᵢ<ⱼ qᵢqⱼ/rᵢⱼ
+External potential|Use the potential produced by other sources, not the charge’s own field.|U = qVext; dipole U = −p · E
+Conductors in equilibrium|The conductor is equipotential, with zero field in its material. Excess charge resides on surfaces.|Just outside a conductor in vacuum: En = σ/ε₀
+Polarisation|Bound charges in a dielectric oppose the applied field. For fixed free charge, the field decreases.|Fully filled parallel plates: E = E₀/K
+Capacitance|Capacitance depends on geometry and medium, not the charge applied to an ideal linear capacitor.|C = Q/ΔV; 1 F = 1 C/V
+Parallel plates|Larger overlap and smaller separation increase capacitance. Neglect edge fields.|C₀ = ε₀A/d
+Dielectric insertion|An isolated capacitor keeps Q fixed; a battery-connected one keeps V fixed.|Full filling: C = KC₀; isolated U → U/K; fixed V: U → KU
+Capacitor networks|Series capacitors share charge magnitude; parallel capacitors share voltage.|Series 1/Ceq = Σ1/Cᵢ; parallel Ceq = ΣCᵢ
+Stored energy|Charging requires increasing work as voltage rises.|U = ½CV² = Q²/(2C) = ½QV; vacuum energy density = ½ε₀E²
+# Current Electricity
+Circuits|A sustained steady current requires a closed conducting path and a source of energy.
+Current|Conventional current follows positive charge motion, opposite to electron drift.|I = dq/dt; 1 A = 1 C/s
+Current density|For uniform normal flow divide current by cross-sectional area.|J = I/A
+Ohm’s law|At fixed physical conditions, ohmic conductors have constant V/I.|V = IR; series R = ΣRᵢ; parallel 1/R = Σ1/Rᵢ
+Drift and resistivity|Scattering limits drift speed. Use number density n and relaxation time τ.|I = neAvd in magnitude; ρ = m/(ne²τ); R = ρL/A
+Non-ohmic devices|A diode’s current depends strongly on polarity. Static resistance need not equal differential resistance.|Rstatic = V/I; rd = dV/dI
+Material properties|Resistivity is a material property; resistance also depends on geometry.|Conductivity σ = 1/ρ; J = σE
+Temperature dependence|Metal resistance usually rises with temperature. Use the linear approximation over a limited range.|ρ ≈ ρ₀[1 + α(T−T₀)]
+Joule heating|Electrical power is the energy transferred each second.|P = VI = I²R = V²/R for a resistor; heat = I²Rt
+Cell and internal resistance|A discharging cell loses voltage across its internal resistance r.|Vterminal = ε−Ir; I = ε/(R+r)
+Cell combinations|Identical cells in series increase emf; in parallel they reduce internal resistance.|Series: nε, nr; parallel: ε, r/n
+Kirchhoff’s rules|Junction balance follows charge conservation; loop balance follows energy conservation for steady circuits.|ΣIin = ΣIout; ΣΔVloop = 0
+Wheatstone bridge|At balance the detector carries no current. Match corresponding arms before writing ratios.|P/Q = R/S; uniform metre bridge: X/R = l/(100−l) with X on left, l in cm
+# Moving Charges and Magnetism
+Magnetic fields|Moving charges produce magnetic fields. A magnetic force alone cannot change a particle’s kinetic energy.
+Lorentz force|Apply the right-hand rule for positive charges; reverse for negative charges.|F = q(E + v × B); straight wire F = I L × B
+Charged-particle path|Perpendicular speed sets radius; parallel speed sets helical pitch. Assume uniform B and nonrelativistic motion.|r = mv⊥/(|q|B); T = 2πm/(|q|B); pitch = v∥T
+Biot–Savart law|Each current element contributes perpendicular to the element and the direction toward the point.|dB = μ₀I(dl × r̂)/(4πr²)
+Circular loop|Fields from N identical turns add on the axis.|B = μ₀NIR²/[2(R²+x²)³ᐟ²]; centre B = μ₀NI/(2R)
+Ampère’s law|For steady current choose a symmetric loop where possible.|∮B · dl = μ₀Ienclosed; long wire B = μ₀I/(2πr)
+Solenoid|A long closely wound air-core solenoid has nearly uniform interior field.|B ≈ μ₀nI; n = turns per metre
+Parallel wires|Parallel currents attract, antiparallel currents repel.|F/L = μ₀I₁I₂/(2πd)
+Current loop torque|A loop behaves as a dipole normal to its plane.|m = NIA; τ = mB sin θ; U = −mB cos θ
+Galvanometer|A radial field makes deflection proportional to current. Use a parallel shunt for an ammeter, series resistance for a voltmeter.|NIAB = κθ; shunt = IgG/(I−Ig); series resistance = V/Ig−G
+# Magnetism and Matter
+Magnetic dipoles|Cutting a bar magnet produces smaller dipoles, not isolated poles.
+Bar magnet|A short magnet resembles a current loop. On the equator its field opposes its dipole moment.|Far axial B = μ₀(2m)/(4πr³); equatorial magnitude is half
+Gauss’s law for magnetism|Magnetic field lines close on themselves. Net magnetic flux through any closed surface vanishes.|∮B · dA = 0
+Magnetisation|Magnetisation M is magnetic moment per volume; H describes the magnetising field.|B = μ₀(H+M); linear medium M = χH, μr = 1+χ
+Magnetic materials|Diamagnets weakly repel, paramagnets weakly attract and ferromagnets exhibit domain alignment.|Diamagnetic χ < 0; paramagnetic χ > 0; Curie law χ = C/T for ideal paramagnets
+# Electromagnetic Induction
+Induction|An emf appears when flux linkage changes. A closed conducting path is needed for circulating current.
+Faraday and Henry|Relative motion or changing current can induce emf. A stationary coil in an unchanging field has no flux-induced emf.
+Magnetic flux|Use the angle between B and the area normal.|Φ = ∫B · dA = BA cos θ for a uniform field and flat loop
+Faraday’s law|Faster changes and more turns increase induced emf.|ε = −N dΦ/dt
+Lenz’s law|Induced current opposes the change in flux, not necessarily the original field.|Increasing inward flux induces an outward field.
+Motional emf|A moving conductor separates charges through magnetic force. The simple expression requires mutually perpendicular rod, velocity and field.|ε = BLv
+Inductance|Self-induction resists current changes; mutual induction couples two circuits.|ε₁ = −L dI₁/dt; ε₂ = −M dI₁/dt; U = ½LI²
+AC generator|A rotating coil converts mechanical work into sinusoidal emf.|For Φ = BA cos ωt, ε = NBAω sin ωt
+# Alternating Current
+Sinusoidal AC|RMS values give equivalent resistive heating. The mean over a full cycle is zero.|Vrms = V₀/√2; Irms = I₀/√2
+Pure resistor|Current and voltage are in phase.|Irms = Vrms/R
+Phasors|Represent sinusoidal quantities of equal frequency by rotating vectors. Add components, not just magnitudes.|Phase difference Δφ = ωΔt
+Pure inductor|Current lags voltage by π/2. Reactance increases with frequency.|XL = ωL
+Pure capacitor|Current leads voltage by π/2. Reactance falls with frequency.|XC = 1/(ωC)
+Series LCR|At resonance reactances cancel, impedance is minimum and current maximum.|Z = √[R²+(XL−XC)²]; I = V/Z; ω₀ = 1/√(LC)
+Power factor|Only the in-phase current contributes to average real power.|Pavg = Vrms Irms cos φ; series cos φ = R/Z
+Ideal transformer|A step-up transformer increases voltage and decreases current. Changing flux is essential.|Vs/Vp = Ns/Np = Ip/Is
+# Electromagnetic Waves
+Origin|Accelerating charges radiate electromagnetic waves, which can propagate through vacuum.
+Displacement current|Changing electric flux accounts for current continuity across a charging capacitor.|In vacuum Id = ε₀ dΦE/dt
+Wave structure|Electric and magnetic fields oscillate in phase, perpendicular to each other and the propagation direction.|c = 1/√(μ₀ε₀) = E₀/B₀ = fλ
+Spectrum|Increasing frequency means increasing photon energy and decreasing vacuum wavelength.|Radio → microwave → infrared → visible → ultraviolet → X-rays → gamma rays
+# Ray Optics and Optical Instruments
+Ray approximation|Use rays when optical dimensions greatly exceed wavelength. Measure signed distances from the pole or optical centre, positive along incident light.
+Spherical mirrors|Paraxial rays obey the mirror equation. Negative magnification indicates an inverted image.|1/f = 1/v + 1/u; m = −v/u; f = R/2
+Refraction|Frequency remains unchanged across an interface; speed and wavelength change.|n = c/v; n₁ sin i = n₂ sin r
+Total internal reflection|Light must travel from higher to lower refractive index and incidence must exceed the critical angle.|sin ic = n₂/n₁ for n₁ > n₂
+Spherical refraction and lenses|Use Cartesian signs. For thin lenses in contact add powers, with focal lengths in metres.|n₂/v − n₁/u = (n₂−n₁)/R; thin lens 1/f = 1/v−1/u; m = v/u; P = 1/f; in air 1/f = (n−1)(1/R₁−1/R₂)
+Prism|At minimum deviation the ray path is symmetric.|δ = i+e−A; in air n = sin[(A+δmin)/2]/sin(A/2)
+Optical instruments|For relaxed viewing the final image is at infinity. Use D = 25 cm for a normal eye.|Magnitudes: simple magnifier D/f; compound microscope ≈ (L/fₒ)(D/fₑ); astronomical telescope fₒ/fₑ
+# Wave Optics
+Wavefronts|A wavefront joins points in the same phase. Rays are normal to it in an isotropic medium.|Δφ = 2πΔx/λ for path difference in one medium
+Huygens’ principle|Each point of a wavefront emits secondary wavelets. Their forward envelope gives the new wavefront.|Wavelet radius = vΔt
+Reflection and refraction|Different wave speeds rotate the wavefront at an interface.|i = r for reflection; sin i/sin r = v₁/v₂ for refraction
+Coherence|Stable interference needs equal frequency and constant phase difference. Independent incoherent intensities add on average.|I = I₁+I₂+2√(I₁I₂) cos φ for coherent waves of matching polarisation
+Young’s double slit|For in-phase slits, wide screen distance D and small angles, bright and dark fringes alternate.|β = λD/d; bright Δ = nλ; dark Δ = (n+½)λ
+Single-slit diffraction|Narrower slits broaden the central maximum. The first minima bound it.|a sin θ = nλ, n = ±1, ±2, …; central width ≈ 2Dλ/a
+Polarisation|Polarisation shows light is transverse. An ideal first polariser halves unpolarised intensity.|Malus: I = I₀ cos²θ for polarised input; Brewster: tan iB = n₂/n₁
+# Dual Nature of Radiation and Matter
+Wave–particle duality|Interference reveals wave behaviour; individual energy transfers reveal quantisation.|Photon energy E = hf = hc/λ
+Electron emission|The work function is the minimum energy needed to release an electron from a surface.|1 eV ≈ 1.602 × 10⁻¹⁹ J
+Photoelectric threshold|Below threshold frequency, ordinary single-photon emission cannot occur regardless of intensity.|f₀ = φ/h; λmax = hc/φ
+Stopping potential|Above threshold, raising intensity at fixed frequency increases saturation current, not maximum electron energy.|Kmax = eVs using stopping voltage magnitude
+Classical theory limits|Prompt emission and the threshold frequency contradict continuous energy accumulation by electrons.
+Einstein’s equation|One photon supplies the work function and the maximum outgoing kinetic energy.|hf = φ + ½mvmax² = φ + eVs
+Photon momentum|Photons have momentum despite zero rest mass.|p = h/λ = E/c; E(eV) ≈ 1240/λ(nm)
+Matter waves|Larger momentum means shorter wavelength. For an electron accelerated from rest use the nonrelativistic approximation.|λ = h/p; λ ≈ 12.27/√V Å for V in volts
+# Atoms
+Atomic models|A successful model must account for stability and discrete emission frequencies.
+Rutherford scattering|Most alpha particles pass through; rare large deflections imply a compact positive nucleus.|Head-on closest approach: Kinitial = k(2e)(Ze)/rmin for a heavy fixed nucleus
+Atomic spectra|An emission line corresponds to a downward transition between allowed levels.|hf = Ei−Ef
+Bohr model|For a hydrogen-like one-electron ion, angular momentum is quantised and bound energies are negative.|mvr = nℏ; rₙ = 0.529 n²/Z Å; Eₙ = −13.6 Z²/n² eV
+Hydrogen line series|The lower level fixes the series: Lyman 1, Balmer 2, Paschen 3.|1/λ = RZ²(1/nlow² − 1/nhigh²); R ≈ 1.097 × 10⁷ m⁻¹
+Standing matter waves|An allowed orbit contains a whole number of electron wavelengths.|2πr = nλ
+# Nuclei
+Nuclear notation|Z counts protons, N neutrons and A nucleons.|A = Z+N
+Mass and composition|Isotopes share Z; isobars share A; isotones share N. Do not mix atomic and bare nuclear masses.|1 u ≈ 931.5 MeV/c²
+Nuclear size|Radius increases slowly with mass number, so nuclear density is roughly constant.|R ≈ 1.2 A¹ᐟ³ fm
+Binding energy|Mass defect measures energy required to separate nucleons. Compare stability using binding energy per nucleon.|Using atomic masses: Δm = ZmH + Nmn − Matom; BE = Δmc²
+Nuclear force|Short-range attraction binds nucleons despite electric repulsion. Repulsion dominates at extremely short distances.
+Radioactivity|A constant decay probability gives exponential decrease. Alpha decay changes (A,Z) by (−4,−2); beta-minus by (0,+1).|N = N₀ exp(−λt); activity = λN; half-life = ln 2/λ; mean life = 1/λ
+Fission and fusion|Both release energy when products have greater binding energy per nucleon.|Q = (Σminitial − Σmfinal)c²
+# Semiconductor Electronics
+Bands|Allowed energy bands and their occupation determine how readily carriers move.
+Material classes|Metals have partially filled or overlapping bands; semiconductors have smaller forbidden gaps than insulators.
+Intrinsic semiconductor|Thermal excitation creates an electron and a hole together.|n = p = nᵢ; σ = e(nμₑ + pμₕ)
+Extrinsic semiconductor|Donors give n-type material; acceptors give p-type. The bulk remains neutral.|At thermal equilibrium in a nondegenerate semiconductor: np = nᵢ²
+p–n junction|Diffusion leaves fixed ions in a depletion region. The resulting drift current balances diffusion at equilibrium.
+Diode bias|Forward bias connects p to positive and lowers the barrier. Reverse bias widens depletion and gives small current before breakdown.
+Rectification|A diode allows predominantly one-way conduction. A full-wave circuit uses both half cycles.|Ripple frequency: half-wave f; full-wave 2f

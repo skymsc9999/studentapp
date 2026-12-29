@@ -1,0 +1,80 @@
+# Some Basic Concepts of Chemistry
+Matter and composition|Elements contain one type of atom. Compounds have fixed chemical proportions; mixtures have variable proportions.
+Moles and particles|Use molar mass M in g/mol when sample mass m is in grams. Count atoms separately from molecules.|n = m/M = N/NA; NA = 6.02214076 × 10²³ mol⁻¹
+Gas stoichiometry|Use absolute temperature and consistent pressure–volume units. Molar volume depends on the stated pressure.|PV = nRT; at 273.15 K and 1 atm, ideal Vm ≈ 22.4 L/mol
+Uncertainty|Accuracy measures closeness to the accepted value; precision measures repeatability. Keep guard digits until the final step.|Percentage error = 100 × |measured−accepted|/|accepted|
+Chemical combination|Balance atoms before comparing mole ratios. In a closed chemical reaction total mass is conserved.
+Atomic mass|Weight each isotope’s mass by its fractional abundance.|Average mass = Σ(fraction × isotope mass)
+Empirical and molecular formula|Divide element masses by atomic masses, then reduce mole ratios to small whole numbers.|Molecular formula multiplier = molar mass / empirical formula mass
+Limiting reagent|For each reactant divide available moles by its balanced coefficient. The smallest result limits reaction extent.|Yield % = 100 × actual yield / theoretical yield
+Dilution|Adding solvent preserves solute amount if no reaction occurs.|C₁V₁ = C₂V₂
+# Structure of Atom
+Subatomic particles|Cathode rays revealed electrons. Atomic number identifies the element; isotopes differ in neutrons.|Neutrons = A−Z; electrons in Xᵐ⁺ = Z−m
+Atomic models|Rutherford’s compact nucleus explained scattering but not classical orbital stability or line spectra.
+Radiation and quantisation|Absorption raises an electron to a higher level. Energy comes in photon-sized packets.|c = νλ in vacuum; ΔE = hν; h ≈ 6.626 × 10⁻³⁴ J s
+Bohr orbits|Use only for hydrogen-like ions. Higher n means larger radius and weaker binding.|Eₙ = −13.6Z²/n² eV; rₙ = 52.9 n²/Z pm
+Matter waves and uncertainty|An orbital is a probability distribution, not a fixed orbit.|λ = h/p; Δx Δpₓ ≥ h/(4π)
+Quantum numbers and nodes|n labels the shell, l the subshell, m its orientation. Each orbital accommodates two opposite spins.|l = 0…n−1; m = −l…+l; orbitals = 2l+1 per subshell; radial nodes = n−l−1; angular nodes = l
+Electronic configuration|Fill lower n+l first, lower n on ties. Hund favours single occupancy before pairing; Pauli forbids identical quantum-number sets.|Shell capacity = 2n²; Cr: [Ar]3d⁵4s¹; Cu: [Ar]3d¹⁰4s¹
+# Classification of Elements and Periodicity
+Need for classification|Similar valence configurations produce recurring chemical behaviour.
+Early periodic systems|Mendeleev used atomic mass and chemical similarity and left gaps for undiscovered elements.
+Modern periodic law|Properties recur as a function of atomic number. The modern table has seven periods and eighteen groups.
+Element identity|An element’s identity is fixed by its proton count, not its mass or ionic charge.
+Configuration and position|The highest occupied principal shell usually gives the period. Main-group valence electrons indicate group.
+Electronic blocks|The differentiating subshell identifies s, p, d or f block. Helium has 1s² but noble-gas chemistry.|Block widths: 2, 6, 10, 14
+Periodic trends|Across a period radius generally decreases and ionisation enthalpy increases. Within an isoelectronic series higher Z means smaller radius.|First ionisation exceptions: Be > B, N > O. Electron gain is more exothermic for Cl than F.
+# Chemical Bonding and Molecular Structure
+Lewis structures|Count all valence electrons, adjust for charge, then assign bonds and lone pairs. H needs a duet; BF₃ is electron deficient.|Formal charge = valence electrons − nonbonding electrons − ½ bonding electrons
+Ionic bonding|Lattice attraction favours small, highly charged ions. Small highly charged cations polarise large anions, increasing covalent character.|Electrostatic energy magnitude ∝ |z₊z₋|/r
+Bond parameters|Higher bond order generally shortens and strengthens bonds. Add bond dipoles as vectors.|Dipole moment μ = qd; symmetric CO₂ has μnet = 0
+VSEPR|Lone pairs compress bond angles. Multiple bonds count as one electron domain.|Repulsion: LP–LP > LP–BP > BP–BP; CH₄ 109.5°, NH₃ ≈ 107°, H₂O ≈ 104.5°
+Valence bond theory|Head-on overlap forms σ bonds; sideways overlap forms π bonds.|Double = 1σ + 1π; triple = 1σ + 2π
+Hybridisation|Count σ bonds and lone pairs at a main-group centre to predict electron geometry.|2 sp linear; 3 sp² trigonal planar; 4 sp³ tetrahedral; 5 trigonal bipyramidal; 6 octahedral
+Molecular orbitals|Bonding electrons stabilise; antibonding electrons destabilise. Unpaired electrons indicate paramagnetism.|Bond order = (Nb−Na)/2
+Diatomic molecules|O₂ has two unpaired π* electrons. Removing one antibonding electron increases bond order.|Bond orders: N₂ 3; O₂⁺ 2.5; O₂ 2; O₂⁻ 1.5; O₂²⁻ 1
+Hydrogen bonding|Hydrogen bound to F, O or N can interact with a lone pair. Intermolecular association usually raises boiling point; intramolecular bonding may reduce association.
+# Chemical Thermodynamics
+System and surroundings|Chemistry convention: heat into and work on the system are positive. State functions depend only on endpoints.|ΔU = q + w; constant external pressure w = −PextΔV
+Calorimetry|At fixed volume with only pressure–volume work, heat equals ΔU. At fixed pressure it equals ΔH.|q = mcΔT; qreaction = −qsurroundings for an isolated calorimeter
+Enthalpy|Account for the change in gaseous mole count using balanced coefficients.|H = U+PV; ΔH = ΔU + ΔngRT for ideal gases at fixed T
+Hess’s law|Add reactions and their enthalpies. Reversing a reaction reverses the sign.|ΔH°rxn = ΣνΔHf°(products) − ΣνΔHf°(reactants)
+Bond enthalpies|Breaking bonds costs energy; making bonds releases energy. Average bond enthalpies give gas-phase estimates.|ΔH ≈ Σ bonds broken − Σ bonds formed
+Entropy and spontaneity|At constant temperature and pressure a negative Gibbs change favours forward change, not necessarily a fast reaction.|ΔG = ΔH−TΔS at fixed T; ΔS = qrev/T for an isothermal reversible step
+Equilibrium|The actual ΔG vanishes at equilibrium; standard ΔG° need not vanish.|ΔG = ΔG° + RT ln Q; ΔG° = −RT ln K
+# Equilibrium
+Physical equilibrium|In a closed system evaporation and condensation can continue at equal rates. Constant composition does not mean motion stops.
+Chemical equilibrium|Forward and reverse rates become equal. Reactant and product concentrations need not be equal.
+Mass action|Raise each equilibrium concentration to its balanced coefficient. Reversing the reaction inverts K.|aA + bB ⇌ cC + dD: Kc = [C]ᶜ[D]ᵈ/([A]ᵃ[B]ᵇ)
+Homogeneous gases|Use gaseous coefficients only in the mole change.|Kp = Kc(RT)^(Δng) in conventional ideal-gas units
+Heterogeneous systems|Omit pure solids and pure liquids from K because their activities are unity.|CaCO₃(s) ⇌ CaO(s)+CO₂(g): Kp depends only on CO₂ pressure
+Reaction direction|Compare current Q with equilibrium K at the same temperature.|Q < K: forward; Q > K: reverse; Q = K: equilibrium
+Free energy|A large K favours products under standard-state comparison.|ΔG = RT ln(Q/K)
+Le Chatelier’s principle|Compression favours fewer gas moles; heating favours the endothermic direction. Catalysts change rates, not K.
+Water ionisation|At 25 °C neutral water has equal hydrogen and hydroxide concentrations.|Kw = [H⁺][OH⁻] ≈ 10⁻¹⁴; pH + pOH = 14 at 25 °C
+Acids and bases|Brønsted acids donate protons; Lewis acids accept electron pairs. Stronger acids have weaker conjugate bases.|pH ≈ −log₁₀[H⁺] in dilute solution; KaKb = Kw for a conjugate pair
+Weak electrolytes|For a weak monoprotic acid or weak base with small ionisation, neglect dissociation relative to initial concentration C.|[H⁺] ≈ √(KaC); [OH⁻] ≈ √(KbC)
+Buffers|A weak acid and its conjugate base resist pH change. Account for added strong acid or base before taking the ratio.|pH ≈ pKa + log₁₀([A⁻]/[HA])
+Solubility product|Precipitation is favoured when the ionic product exceeds Ksp. Include stoichiometric factors in pure water.|AB: Ksp = s²; AB₂: Ksp = 4s³
+# Redox Reactions
+Classical definitions|Oxidation can add oxygen or remove hydrogen; reduction reverses these changes.
+Electron transfer|Oxidation loses electrons and reduction gains them. The oxidising agent itself gets reduced.|Electrons lost = electrons gained
+Oxidation numbers|The sum equals species charge. Oxygen is usually −2, peroxide oxygen −1. Hydrogen in metal hydrides is −1.|Equivalent mass = molar mass / reaction-specific electron transfer number
+Electrodes|Oxidation always occurs at the anode and reduction at the cathode. Electrode signs depend on cell type.|Using reduction potentials: Ecell = Ecathode − Eanode
+# Organic Chemistry: Basic Principles and Techniques
+Carbon bonding|Carbon forms four bonds. Hybridisation controls geometry and carbon–carbon bond length.|C–C > C=C > C≡C in bond length
+Structural representation|In skeletal drawings, unlabelled vertices and endpoints represent carbon. Supply hydrogens to complete valence.
+Classification|Identify open chains, rings, aromatic systems and the principal functional group before naming.
+Nomenclature|Choose a parent containing the principal group and give that group priority in numbering. Alphabetise substituent names.
+Isomerism|Structural isomers differ in connectivity; stereoisomers keep connectivity but differ in space.|For ordinary neutral C,H,N,halogen,O compounds: unsaturation = (2C+2+N−H−X)/2
+Bond cleavage|Homolysis produces radicals; heterolysis produces ions. Curved arrows start at the electron source.
+Electronic effects|Induction travels through σ bonds; resonance delocalises electrons across conjugated orbitals. Nucleophiles donate electron pairs.|Simple alkyl carbocation stability: 3° > 2° > 1° > methyl; check resonance first
+Purification|Distil by volatility, crystallise by solubility and separate by differential adsorption or partition.|Chromatography Rf = solute distance / solvent-front distance
+Elemental analysis|Sodium fusion converts covalently bound heteroatoms into testable ions. Combustion analysis measures carbon dioxide and water.|mC = 12mCO₂/44; mH = 2mH₂O/18
+# Hydrocarbons
+Classification|Saturated acyclic hydrocarbons have only single bonds. Rings and π bonds reduce hydrogen count.|Acyclic: alkane CₙH₂ₙ₊₂; monoalkene CₙH₂ₙ; monoalkyne CₙH₂ₙ₋₂
+Alkanes|Light initiates radical halogenation. Rotation about single bonds gives conformations; staggered ethane is more stable.|Wurtz: 2RX + 2Na → R–R + 2NaX in dry ether
+Alkenes|Electrophilic addition consumes the π bond. In ordinary HX addition, H generally goes to the carbon already bearing more H.|Peroxide-induced anti-Markovnikov addition applies to HBr, not HCl or HI.
+Alkynes|Terminal alkynes have an acidic sp C–H bond. Partial reduction controls alkene geometry.|Internal alkyne: Lindlar catalyst → cis; Na/liquid NH₃ → trans
+Aromatic hydrocarbons|A planar cyclic conjugated system with 4n+2 π electrons is aromatic. Benzene favours electrophilic substitution.|Halogens deactivate but direct ortho/para; nitro directs meta.
+Health effects|Some fused aromatic hydrocarbons in smoke are carcinogenic. Aromatic stability does not imply biological safety.

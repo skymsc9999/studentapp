@@ -1,0 +1,18 @@
+# Polymers
+Chain growth|Unsaturated monomers add to a growing chain. Match monomer and repeat unit rather than confusing polymer and monomer names.|Ethene → polyethylene; vinyl chloride → PVC; tetrafluoroethene → PTFE
+Condensation|Bifunctional monomers can form chains by successive reactions that release small molecules.|Nylon-6,6: adipic acid + hexamethylenediamine. PET: terephthalic acid + ethylene glycol.
+Polymer properties|Crosslinks restrict chain movement. Thermoplastics soften on heating; extensively crosslinked thermosets do not remelt.|Natural rubber: cis-1,4-polyisoprene; vulcanisation adds sulfur crosslinks.
+# Chemistry in Everyday Life
+Drug targets|A receptor antagonist blocks a response, while an agonist mimics a signalling molecule. Enzyme inhibitors reduce catalytic activity.
+Antimicrobials|Antiseptics are used on living tissue; disinfectants on inanimate surfaces. Antibiotics target susceptible bacteria, not viruses.
+Cleansing agents|Amphiphilic molecules surround grease in micelles. Calcium and magnesium form insoluble salts with ordinary soap.|Soap: RCOO⁻Na⁺ or RCOO⁻K⁺; synthetic sulfonate detergents generally work better in hard water.
+# Digestion and Absorption
+Digestive enzymes|Salivary amylase starts starch breakdown. Acidic stomach conditions favour pepsin. Pancreatic and intestinal enzymes complete most digestion in the small intestine.|Bile emulsifies fat but contains no digestive enzymes.
+Absorption|Villi and microvilli expand absorptive surface. Monosaccharides and amino acids enter blood capillaries; most long-chain dietary fats leave as chylomicrons through lacteals.
+# Reproduction in Organisms
+Asexual reproduction|A single parent produces offspring without gamete fusion. Genetic differences can still arise from mutation.|Amoeba: binary fission; Hydra: budding; potato: vegetative propagation by tuber buds
+Sexual reproduction|Gamete formation and transfer precede syngamy. Zygote development follows fertilisation.|Haploid gametes n+n → diploid zygote 2n
+# Environmental Issues
+Water pollution|Nutrient enrichment drives algal growth. Decomposition can then deplete dissolved oxygen and harm aquatic organisms.|High biochemical oxygen demand generally signals a greater biodegradable organic load.
+Biomagnification|Persistent substances can reach higher concentrations at successive trophic levels. Bioaccumulation instead describes buildup within one organism.|Examples: DDT and methylmercury
+Atmosphere|Greenhouse gases absorb outgoing infrared radiation. Stratospheric ozone absorbs ultraviolet radiation; its depletion is a distinct problem.|CO₂ and CH₄ contribute to warming; chlorine radicals from CFCs catalyse ozone loss.

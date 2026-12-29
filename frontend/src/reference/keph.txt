@@ -1,0 +1,134 @@
+# Units and Measurements
+Measurement|A measurement compares a quantity with a standard. Changing units changes the number, not the quantity.|n₁u₁ = n₂u₂
+SI units|The seven base units are metre, kilogram, second, ampere, kelvin, mole and candela.|1 N = 1 kg m s⁻²; 1 J = 1 N m
+Significant figures|Round sums to the least precise decimal place and products to the fewest significant figures. Round only at the end.|For positive x, y and z = xᵃyᵇ, maximum small relative error Δz/z ≈ |a| Δx/x + |b| Δy/y
+Dimensions|Express derived quantities as powers of base dimensions.|[v] = LT⁻¹; [F] = MLT⁻²
+Dimensional equations|Pressure is force per area; energy is force times distance.|[P] = ML⁻¹T⁻²; [E] = ML²T⁻²
+Dimensional analysis|Add only terms with identical dimensions. A dimensionally correct equation may still be physically wrong.|Arguments of sin, exp and log must be dimensionless.
+# Motion in a Straight Line
+Position and displacement|Distance counts the entire path; displacement compares endpoints.|Δx = x₂ − x₁; average velocity = Δx/Δt
+Instantaneous velocity|The tangent slope of a position–time graph gives signed velocity. Speed is its magnitude.|v = dx/dt; speed = |v|
+Acceleration|Velocity changes by the signed area under an acceleration–time graph.|a = dv/dt = v dv/dx
+Uniform acceleration|Use a consistent positive direction. These equations require constant acceleration.|v = u + at; s = ut + ½at²; v² = u² + 2as
+Relative velocity|Subtract the observer’s velocity, including its sign.|v(A relative to B) = vA − vB
+# Motion in a Plane
+Two-dimensional motion|Resolve motion along perpendicular axes sharing the same time interval.|r = x î + y ĵ
+Scalars and vectors|A vector needs magnitude and direction. Mass is scalar; momentum is vector.|Magnitude = √(Ax² + Ay²)
+Scalar multiplication|A negative multiplier reverses direction; its absolute value scales length.|Magnitude of kA = |k| times magnitude of A
+Graphical addition|Place vectors head to tail. Subtraction adds a reversed vector.|A − B = A + (−B)
+Resolution|Measure θ from the positive x axis; signs follow the quadrant.|Ax = A cos θ; Ay = A sin θ
+Analytical addition|Add like components first. For two vectors use their included angle.|R² = A² + B² + 2AB cos θ
+Planar velocity|Velocity is tangent to the path; acceleration can change speed or direction.|v = dr/dt; a = dv/dt
+Constant acceleration|Apply the same vector equation separately to each axis.|r = r₀ + ut + ½at²
+Projectile motion|Neglect drag and take uniform g. Flight time and range below assume equal launch and landing heights.|T = 2u sin θ/g; H = u²sin²θ/(2g); R = u²sin 2θ/g
+Uniform circular motion|Speed stays constant while acceleration points inward.|v = ωr; a = v²/r = ω²r; T = 2π/ω
+# Laws of Motion
+Force and motion|Draw forces acting on the chosen object, not those it exerts on others.|Net force = vector sum of external forces
+Aristotle’s fallacy|Friction explains why everyday objects slow down. Sustained motion does not itself require a force.
+Inertia|Mass measures resistance to acceleration, not resistance to velocity.|For equal force, a ∝ 1/m
+First law|In an inertial frame, zero net force preserves velocity, including rest.|ΣF = 0 ⇒ v constant
+Second law|Force changes momentum. Impulse is the signed area under the force–time curve.|F = dp/dt; F = ma for fixed mass; J = ∫F dt = Δp
+Third law|Action and reaction are simultaneous and act on different bodies.|F₁₂ = −F₂₁
+Momentum conservation|Internal forces cancel in the total momentum balance.|Zero external impulse ⇒ Σpᵢ = Σp𝒻
+Particle equilibrium|Resolve all forces, including tension and normal reaction.|ΣFx = ΣFy = 0 in a plane
+Friction|Static friction adjusts up to a limit. Kinetic friction opposes relative sliding.|fₛ ≤ μₛN; fₖ = μₖN
+Circular dynamics|Centripetal force is the net inward component, not an extra force.|ΣF inward = mv²/r; frictionless banking: tan θ = v²/(rg)
+Inclined planes|Choose axes parallel and normal to the slope. Include extra forces before finding N.|Weight components: mg sin θ downhill, mg cos θ into plane
+# Work, Energy and Power
+Energy transfer|Use energy to relate initial and final states when time is unknown.|1 J = 1 kg m² s⁻²
+Work–energy theorem|Net work, not the work of just one force, changes kinetic energy.|Wnet = ΔK
+Constant force|Only the component along displacement does work. Perpendicular force does none.|W = Fs cos θ
+Kinetic energy|Kinetic energy depends on the reference frame. Use the nonrelativistic relation.|K = ½mv² = p²/(2m)
+Variable force|The signed area under the force–position graph gives work.|W = ∫ Fx dx
+Variable-force dynamics|Integrate along the path even when acceleration varies.|∫ Fnet · dr = ½m(v² − u²)
+Potential energy|A conservative force points toward decreasing potential energy.|Fx = −dU/dx; near Earth ΔU = mgΔh
+Mechanical energy|Friction usually reduces mechanical energy but total energy is conserved.|Δ(K + U) = W nonconservative
+Springs|An ideal spring restores toward equilibrium and stores energy for either sign of deformation.|F = −kx; U = ½kx²
+Power|Power is the rate of doing work. Only force along velocity contributes.|Pavg = W/Δt; P = F · v
+Collisions|Conserve momentum for an isolated pair. Only elastic collisions conserve kinetic energy.|e = relative separation speed / approach speed along impact line; sticking: v = (m₁u₁ + m₂u₂)/(m₁ + m₂)
+# Systems of Particles and Rotational Motion
+Rigid bodies|Separate translation of the centre of mass from rotation about it.|K = ½MvCM² + ½ICMω² for planar motion
+Centre of mass|Mass-weighted position lies closer to the heavier particle.|rCM = Σmᵢrᵢ/M
+Motion of centre of mass|Internal forces cannot accelerate the centre of mass of an isolated system.|ΣFext = MaCM
+System momentum|Total momentum equals total mass times centre-of-mass velocity.|P = Σmᵢvᵢ = MvCM
+Vector product|Use the right-hand rule; reversing the order reverses direction.|Magnitude of A × B = AB sin θ
+Angular velocity|Points of a rigid body share ω, not linear speed. Use perpendicular distance to the axis.|v = ωr⊥; pure rolling: vCM = ωR
+Torque and angular momentum|Use the same origin for position, angular momentum and torque.|τ = r × F; L = r × p; τnet = dL/dt about a fixed inertial origin
+Rigid-body equilibrium|Balance both translation and rotation. Choose a pivot through an unknown force.|ΣF = 0; Στ = 0
+Moment of inertia|Mass farther from the axis contributes more. About symmetry axes: ring MR², disc MR²/2, solid sphere 2MR²/5.|I = Σmr⊥²; parallel axes: I = ICM + Md²; plane lamina: Iz = Ix + Iy
+Angular kinematics|For constant angular acceleration, replace linear variables with angular ones.|ω = ω₀ + αt; Δθ = ω₀t + ½αt²
+Fixed-axis dynamics|Use the torque component along the fixed axis and constant I.|τ = Iα; Krot = ½Iω²; P = τω
+Angular momentum conservation|Without external axial torque, decreasing inertia increases angular speed.|Laxis = Iω; I₁ω₁ = I₂ω₂
+# Gravitation
+Central attraction|Gravity acts along the line of centres, so its torque about the attracting centre is zero.|Angular momentum is conserved under a central force.
+Kepler’s laws|Orbits are ellipses with equal areas swept in equal times. For the same dominant mass, compare semi-major axes.|T² = 4π²a³/(GM)
+Universal gravitation|For point masses or non-overlapping spherical masses use centre separation.|F = Gm₁m₂/r²
+Gravitational constant|G is universal, unlike local g.|G ≈ 6.67 × 10⁻¹¹ N m² kg⁻²
+Surface gravity|Ignore rotation and treat Earth as spherical.|g = GM/R²
+Height and depth|Gravity falls with altitude. The linear depth relation assumes uniform density.|gₕ = g[R/(R+h)]²; g at depth d = g(1−d/R)
+Potential energy|With zero at infinity, bound gravitational potential energy is negative.|U = −GMm/r; V = −GM/r
+Escape speed|Minimum launch speed to reach infinity at rest, neglecting atmosphere and rotation.|vₑ = √(2GM/R) = √(2gR)
+Circular satellites|Gravity supplies centripetal acceleration. Use orbital radius, not altitude.|v = √(GM/r); T = 2π√(r³/GM)
+Satellite energy|A higher circular orbit has lower kinetic energy but higher total energy.|E = −GMm/(2r) = −K = U/2
+# Mechanical Properties of Solids
+Elastic behaviour|Elastic deformation reverses after unloading. Plastic deformation leaves a permanent change.
+Stress and strain|Stress is force per area; strain is fractional deformation.|σ = F/A; ε = ΔL/L
+Hooke’s law|In the linear region, stress is proportional to strain.|σ = Yε for uniaxial loading
+Stress–strain curve|The initial slope gives Young’s modulus. Yielding signals permanent deformation.|Elastic energy per volume = ½σε in the linear region
+Elastic moduli|Distinguish stretching, compression and shear.|Y = FL/(AΔL); B = −ΔP/(ΔV/V); shear modulus = shear stress / shear strain
+Wire extension|Longer or thinner wires extend more under the same load.|ΔL = FL/(AY); stored energy = ½FΔL
+# Mechanical Properties of Fluids
+Fluids at rest|A static fluid exerts normal pressure. Buoyancy equals displaced fluid weight.|F buoyant = ρfluid gV displaced
+Pressure|Pressure rises with depth; a hydraulic lift transmits applied pressure.|P = P₀ + ρgh; F₁/A₁ = F₂/A₂ at equal height
+Streamline flow|Steady incompressible flow speeds up in a narrower pipe.|A₁v₁ = A₂v₂
+Bernoulli’s principle|Along a streamline in steady, inviscid, incompressible flow, energy per volume is constant.|P + ½ρv² + ρgh = constant; efflux speed ≈ √(2gh)
+Viscosity|Stokes drag applies to a small sphere in slow, low-Reynolds-number flow.|F = 6πηrv; terminal speed = 2r²(ρsphere−ρfluid)g/(9η) for sinking
+Surface tension|A soap bubble has two surfaces, a liquid drop one. Capillary rise depends on contact angle.|ΔPdrop = 2S/r; ΔPbubble = 4S/r; h = 2S cos θ/(ρgr)
+# Thermal Properties of Matter
+Thermal response|Heating can raise temperature, change phase or cause expansion. Identify the process first.
+Temperature and heat|Temperature sets the direction of spontaneous heat transfer. Heat is energy in transit.|T(K) = t(°C) + 273.15
+Thermometry|Calibrate using fixed points and a linear thermometric property.|t(°F) = 9t(°C)/5 + 32
+Ideal gas|Use absolute pressure and kelvin, never Celsius, in gas laws.|PV = nRT = NkBT
+Expansion|For small temperature changes in isotropic solids, area and volume coefficients are about twice and thrice the linear coefficient.|ΔL = αLΔT; ΔV ≈ 3αVΔT
+Heat capacity|Specific heat is per unit mass; heat capacity refers to the whole object.|Q = mcΔT; C = mc without phase change
+Calorimetry|In an isolated mixture include the container and all phase changes.|ΣQ = 0
+Phase change|At fixed pressure a pure substance absorbs or releases latent heat at constant transition temperature.|Magnitude of Q = mL
+Heat transfer|Conduction needs matter; radiation does not. Use kelvin for radiation.|Steady slab: P = kAΔT/L; net radiation = εσA(T⁴−T₀⁴) to large surroundings
+Newton’s cooling|For small temperature excess and fixed surroundings, the excess decays exponentially.|dT/dt = −k(T−T₀)
+# Thermodynamics
+Thermal systems|Define the system boundary. Closed systems exchange energy but not matter.
+Equilibrium|Bodies in thermal equilibrium have no net heat flow despite molecular motion.|T₁ = T₂
+Zeroth law|If two systems separately equilibrate with a third, they equilibrate with each other. This underlies thermometry.
+Heat, work and internal energy|Internal energy is a state function; heat and work depend on path.|Expansion work by gas = ∫Pext dV
+First law|Physics convention: heat into the system and work done by it are positive.|ΔU = Q − Wby
+Heat capacities|An ideal gas needs more heat at constant pressure than at constant volume.|Molar Cp − Cv = R; γ = Cp/Cv
+State variables|Pressure, volume and temperature describe an equilibrium gas. Ideal-gas internal energy depends only on temperature.|ΔU = nCvΔT for constant molar Cv
+Gas processes|Isochoric: no boundary work. Isothermal ideal gas: no internal energy change. Adiabatic: no heat transfer.|Reversible ideal gas: isothermal Wby = nRT ln(V₂/V₁); adiabatic PVᵞ = constant for fixed γ
+Second law|A cyclic heat engine rejects some heat to a colder reservoir.|η = Wout/Qin = 1 − Qout/Qin using heat magnitudes
+Reversibility|Friction and finite temperature differences produce entropy.|ΔS universe ≥ 0; equality for reversible processes
+Carnot engine|The reversible limit depends only on absolute reservoir temperatures.|ηmax = 1 − Tcold/Thot
+# Kinetic Theory
+Molecular motion|Random molecular impacts produce pressure; temperature measures average translational kinetic energy.
+Particle count|Convert moles to particles before using Boltzmann’s constant.|N = nNA; R = NAkB
+Gas behaviour|Ideal behaviour improves at low pressure and high temperature.|PV/T = constant for fixed ideal gas amount
+Pressure and speed|Lighter molecules move faster at the same temperature. Use molar mass M in kg/mol.|P = ρvᵣₘₛ²/3; vᵣₘₛ = √(3RT/M)
+Equipartition|Each active quadratic energy term contributes ½kBT per molecule.|U = fnRT/2 for f active quadratic terms
+Molar heat capacities|Monatomic gases have f = 3; rigid diatomic gases usually have f = 5.|Cv = fR/2; Cp = Cv + R; γ = 1 + 2/f
+Mean free path|Larger molecular diameter or number density shortens the distance between collisions.|λ = 1/(√2 πd²N/V) for hard spheres
+# Oscillations
+Restoring tendency|Stable equilibrium corresponds to a local potential-energy minimum. Small displacements often give nearly harmonic motion.
+Period and frequency|Period measures time for one complete cycle.|f = 1/T; ω = 2πf
+Simple harmonic motion|Acceleration is proportional to displacement and directed toward equilibrium.|x = A cos(ωt + φ); a = −ω²x
+Circular projection|Project uniform circular motion on a diameter to obtain SHM.|Amplitude = radius; phase = ωt + φ
+Speed and acceleration|Speed peaks at equilibrium; acceleration magnitude peaks at the ends.|v² = ω²(A²−x²); vmax = ωA; amax = ω²A
+Spring oscillator|A linear restoring force gives an amplitude-independent period.|F = −kx; T = 2π√(m/k)
+Energy exchange|Kinetic and potential energy interchange in undamped SHM.|E = ½kA²; U = ½kx²; K = E−U
+Simple pendulum|Use the small-angle approximation with length measured to the bob’s centre.|T ≈ 2π√(L/g)
+# Waves
+Wave propagation|A progressive wave transfers energy without bulk transport of the medium.|v = fλ
+Transverse and longitudinal|Transverse displacement is perpendicular to propagation; longitudinal displacement is parallel. Sound in air is longitudinal.
+Progressive wave|A minus sign between kx and ωt gives propagation along positive x.|y = A sin(kx−ωt+φ); k = 2π/λ
+Wave speed|String speed depends on tension F and linear density μ. Gas sound speed depends on compressibility.|vstring = √(F/μ); vsound = √(γP/ρ) in ideal gas
+Superposition|In a linear medium add displacements, not intensities, for coherent waves.|y = y₁ + y₂
+Reflection and standing waves|Fixed ends invert displacement; free ends do not. Adjacent nodes are λ/2 apart.|Fixed string or open pipe: fₙ = nv/(2L); one closed end: fₙ = (2n−1)v/(4L), n ≥ 1
+Beats|Close frequencies alternately reinforce and cancel. Count loudness maxima per second.|Beat frequency = |f₁−f₂|

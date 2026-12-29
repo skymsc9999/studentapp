@@ -1,0 +1,13 @@
+dist/ 
+.env 
+.env.* 
+*.db 
+*.db-shm 
+*.db-wal 
+*.tsbuildinfo 
+*.log 
+backend/data/ 
+backend/assets/**/*.pdf 
+.vscode/ 
+.devin/ 
+node_modules/ 

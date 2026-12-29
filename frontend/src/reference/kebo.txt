@@ -1,0 +1,122 @@
+# The Living World
+Diversity and naming|Taxonomy identifies, names and classifies organisms. Systematics also considers evolutionary relationships.|Binomial: Genus capitalised, specific epithet lowercase; italicise both in print.
+Taxonomic hierarchy|Species is the basic unit. Higher ranks include more organisms sharing fewer specific traits.|Species → genus → family → order → class → phylum or division → kingdom
+# Biological Classification
+Monera|Prokaryotes lack a membrane-bound nucleus. Cyanobacteria perform oxygenic photosynthesis; Mycoplasma lacks a cell wall.
+Protista|Mostly unicellular eukaryotes include diatoms, dinoflagellates, euglenoids and protozoans.|Diatoms: silica walls; euglenoids: pellicle; some dinoflagellates cause red tides.
+Fungi|Absorptive heterotrophs typically have chitinous walls. Hyphae form a mycelium.|Sexual cycle: plasmogamy → karyogamy → meiosis; a dikaryon is n+n, not 2n.
+Plantae|Plant cells generally possess cellulose walls and chloroplasts. Parasitic and insectivorous plants illustrate nutritional exceptions.
+Animalia|Multicellular eukaryotes lack cell walls, usually ingest food and store carbohydrate as glycogen.
+Viruses, viroids and lichens|Viruses require host cells for replication; viroids are infectious RNA without a protein coat. Lichens pair a fungus with a photosynthetic partner.
+# Plant Kingdom
+Algae|Match pigments and storage materials to algal groups.|Green: chlorophyll a,b and starch; brown: fucoxanthin, laminarin and mannitol; red: phycoerythrin and floridean starch.
+Bryophytes|Nonvascular plants have a dominant gametophyte and attached dependent sporophyte. Water enables fertilisation.|Gametophyte n → gametes; sporophyte 2n → spores by meiosis
+Pteridophytes|Vascular seedless plants have a dominant sporophyte. Heterospory in Selaginella and Salvinia foreshadows seed habit.
+Gymnosperms|Ovules are exposed, not enclosed in an ovary. Seeds are naked and nutritive female gametophyte tissue forms before fertilisation.|Female gametophyte is haploid, unlike typical angiosperm endosperm.
+Angiosperms|Flowering plants enclose ovules in an ovary and undergo double fertilisation.|Typical products: diploid embryo and triploid endosperm
+# Animal Kingdom
+Classification criteria|Compare organisation, symmetry, germ layers, body cavity, segmentation and notochord.|Cnidarians: diploblastic; flatworms: acoelomate; roundworms: pseudocoelomate; annelids: true coelom.
+Non-chordates|Use diagnostic structures instead of habitat. Adult echinoderms are radial but their larvae are bilateral.|Porifera: choanocytes; Cnidaria: cnidocytes; Arthropoda: jointed limbs; Mollusca: mantle; Echinodermata: water vascular system.
+Chordates|A notochord, dorsal hollow nerve cord and pharyngeal slits occur at some developmental stage.|Vertebrate heart chambers: fishes 2; amphibians and most reptiles 3; crocodilians, birds and mammals 4.
+# Morphology of Flowering Plants
+Root|The radicle forms the primary root. Adventitious roots arise elsewhere. Root hairs increase absorptive area.|Mustard: taproot; wheat: fibrous; banyan: prop roots.
+Stem|Nodes, internodes and buds identify stems even underground.|Potato eyes are buds; ginger is a rhizome; sweet potato stores food in roots.
+Leaf|An axillary bud occurs at the base of a leaf, not its individual leaflets. Compare venation and phyllotaxy.
+Inflorescence|In racemose growth the main axis continues and older flowers lie below. In cymose growth the axis terminates in a flower.|Racemose: acropetal; cymose: basipetal
+Flower|Locate other whorls relative to the ovary. Identify placentation from ovule attachment.|Hypogynous: superior ovary; epigynous: inferior. Pea: marginal; tomato: axile; mustard: parietal.
+Fruit|The ovary typically becomes fruit and ovary wall becomes pericarp. Accessory tissues contribute to false fruits.|Parthenocarpy = fruit development without fertilisation
+Seed|An ovule matures into a seed. Cotyledons are embryonic leaves; the grass cotyledon is the scutellum.|Maize retains endosperm; mature pea generally does not.
+Floral description|Read symmetry, sexuality, whorl numbers, fusion and ovary position from floral formulae and diagrams.|K calyx; C corolla; P perianth; A androecium; G gynoecium; parentheses indicate fusion within a whorl.
+Solanaceae|Recognise fused petals, epipetalous stamens and a superior bicarpellary syncarpous ovary with axile placentation.|K(5) C(5) A5 G(2); examples: tomato, potato, brinjal
+# Anatomy of Flowering Plants
+Tissue systems|Epidermal tissue protects, ground tissue fills and supports, vascular tissue transports. Xylem carries water and minerals; phloem moves assimilates.|Xylem parenchyma is living; phloem fibres are dead at maturity.
+Root, stem and leaf sections|Roots have radial bundles and exarch xylem; stems usually have conjoint bundles and endarch xylem.|Typical dicot stem: ring of open bundles; monocot stem: scattered closed bundles. Monocot leaves often have bulliform cells.
+# Structural Organisation in Animals
+Organisation levels|Specialised cells form tissues, tissues form organs, and cooperating organs form systems.|Epithelium covers; connective tissue supports; muscle contracts; nervous tissue transmits signals.
+Frog|Adult frogs exchange gases through skin, buccal lining and lungs. Tadpoles use gills. Fertilisation is usually external.|Two atria + one ventricle; mature red cells are nucleated; adults mainly excrete urea.
+# Cell: The Unit of Life
+Cell as a unit|The cell is the basic structural and functional unit of cellular organisms.
+Cell theory|Schleiden and Schwann linked plants and animals to cellular organisation. Virchow emphasised that cells arise from pre-existing cells.
+Cell overview|The plasma membrane regulates exchange. Smaller cells have a larger surface-area-to-volume ratio.|For a sphere, surface area / volume = 3/r
+Prokaryotes|A nucleoid contains genetic material without a nuclear envelope. Plasmids may carry accessory genes.|70S ribosome = 50S and 30S subunits; sedimentation values are not additive.
+Eukaryotic cells|A nuclear envelope and membrane-bound organelles compartmentalise cellular reactions.|Cytosolic 80S ribosome: 60S and 40S subunits. Rough ER makes secretory proteins; Golgi modifies and sorts.
+Membrane transport|Simple and facilitated diffusion follow gradients. Active transport uses energy to move substances against an electrochemical gradient.|Osmosis moves water toward lower water potential through a selectively permeable membrane.
+Organelles and cytoskeleton|Mitochondrial cristae and chloroplast thylakoids carry electron transport chains. Both organelles contain their own DNA.|Typical motile cilium: 9 peripheral doublets + 2 central microtubules; centriole: 9 triplets
+# Biomolecules
+Chemical composition|Acid-soluble material contains small metabolites. Lipids appear in the insoluble fraction as membrane fragments despite low individual molecular mass.
+Primary and secondary metabolites|Primary metabolites participate in central functions. Secondary products include alkaloids, pigments and many defence compounds.
+Macromolecules|Proteins, nucleic acids and polysaccharides are polymers. Lipids generally are not repeating-unit polymers.
+Proteins|Amino acids differ in their R groups and are linked by peptide bonds.|Peptide link: –CO–NH–
+Polysaccharides|Starch stores plant carbohydrate, glycogen stores animal carbohydrate and cellulose supports plant walls.|Cellulose: β(1→4) glucose; glycogen: α(1→4) chains with α(1→6) branches
+Nucleic acids|Nucleotides form directional strands through phosphodiester bonds.|Purines: A, G; pyrimidines: C, T, U; backbone linkage: 3′–5′
+Protein structure|Primary structure is sequence; secondary includes helices and sheets; tertiary is the folded chain; quaternary joins subunits.|Adult haemoglobin has two α and two β chains.
+Enzymes|Active sites bind substrates and lower activation barriers. A competitive inhibitor competes for the active site.|Simple Michaelis–Menten kinetics: v = Vmax[S]/(Km+[S]); at [S] = Km, v = Vmax/2
+# Cell Cycle and Cell Division
+Interphase|G₁ supports growth, S duplicates DNA, and G₂ prepares for division. Count chromosomes by centromeres.|Diploid G₁: 2n, 2C; after S: 2n, 4C
+Mitosis|Chromosomes condense, align, separate sister chromatids and reform nuclei.|Prophase → metaphase → anaphase → telophase; plants form a cell plate, animals a cleavage furrow.
+Mitotic significance|Mitosis maintains chromosome number during growth, replacement and asexual reproduction.|One diploid parent normally yields two diploid daughters.
+Meiosis|Homologues separate in meiosis I; sisters in meiosis II. There is no intervening S phase.|Prophase I: leptotene → zygotene (synapsis) → pachytene (crossing over) → diplotene (chiasmata evident) → diakinesis
+Meiotic significance|Reduction balances fertilisation. Independent assortment and recombination generate variation.|After I: n, 2C; after II: n, 1C. For k independently assorting heterozygous loci, 2ᵏ different gamete types are possible.
+# Photosynthesis in Higher Plants
+Overall reaction|Light drives carbohydrate production from carbon dioxide. Released oxygen comes from water.|Net shorthand: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ in light
+Early experiments|Priestley linked plants with air restoration; Ingenhousz showed the need for light and green tissues; Engelmann identified action-spectrum peaks.
+Sites|Thylakoid membranes carry light reactions. The chloroplast stroma contains Calvin-cycle enzymes.
+Pigments|Chlorophyll a is the main reaction-centre pigment. Accessory pigments broaden absorption and protect against photooxidation.|PSII: P680; PSI: P700
+Light reactions|Water splitting at PSII supplies electrons and contributes protons to the lumen.|2H₂O → O₂ + 4H⁺ + 4e⁻
+Electron transport|Linear flow proceeds from water through PSII and PSI to NADP⁺. Proton flow through ATP synthase makes ATP.|Linear flow: ATP, NADPH, O₂; cyclic PSI flow: ATP without net NADPH or O₂
+Calvin cycle|RuBisCO fixes CO₂ onto RuBP. Reduction yields triose phosphate; regeneration restores RuBP.|Per CO₂: 3 ATP + 2 NADPH; per hexose equivalent: 18 ATP + 12 NADPH
+C₄ pathway|PEP carboxylase first fixes bicarbonate in mesophyll; bundle-sheath cells concentrate CO₂ around RuBisCO.|First stable product oxaloacetate, 4C; typical cost per CO₂: 5 ATP equivalents + 2 NADPH
+Photorespiration|RuBisCO oxygenation consumes resources and releases CO₂ without producing sugar. High temperature and low internal CO₂ favour it.|Chloroplast → peroxisome → mitochondrion are involved.
+Limiting factors|Light, CO₂, temperature and water interact. Raising a nonlimiting factor alone will not increase the rate.
+# Respiration in Plants
+Gas exchange|Plants respire continuously. Oxygen and carbon dioxide diffuse through stomata, lenticels and intercellular spaces.
+Glycolysis|Cytosolic breakdown of glucose forms two pyruvates without directly requiring oxygen.|Per glucose: 2 pyruvate, net 2 ATP and 2 NADH
+Fermentation|Reduction of pyruvate or its derivative regenerates NAD⁺ so glycolysis continues.|Yeast: ethanol + CO₂; lactate fermentation: lactate. Net 2 ATP per glucose including glycolysis.
+Aerobic respiration|Pyruvate oxidation forms acetyl-CoA. The mitochondrial matrix hosts most citric acid cycle reactions.|Per acetyl-CoA in cycle: 3 NADH, 1 FADH₂, 1 GTP equivalent, 2 CO₂
+Electron transport and balance|The inner mitochondrial membrane couples electron transfer to a proton gradient. Oxygen is the terminal acceptor.|Before oxidative phosphorylation per glucose: 10 NADH, 2 FADH₂ and 4 net ATP/GTP equivalents. Actual ATP yield varies.
+Amphibolic pathway|Respiratory intermediates support both breakdown and biosynthesis. Fats enter through glycerol and acetyl-CoA routes.
+Respiratory quotient|Compare gas volumes under the same conditions to infer respiratory substrate.|RQ = CO₂ evolved / O₂ consumed; carbohydrate 1, fats about 0.7, organic acids often >1
+# Plant Growth and Development
+Growth|Meristems supply dividing cells. Arithmetic growth adds equal amounts; exponential growth adds equal fractions over equal times.|Lₜ = L₀ + rt; Wₜ = W₀ exp(rt); relative growth rate = ln(W₂/W₁)/(t₂−t₁)
+Differentiation|Cells specialise; dedifferentiation restores division in mature cells. Redifferentiation produces specialised descendants.|Interfascicular cambium illustrates dedifferentiation.
+Development|Growth and differentiation interact with genes and the environment. Heterophylly illustrates developmental plasticity.
+Growth regulators|Match hormone to effect rather than treating every hormone as a general growth promoter.|Auxin: apical dominance; gibberellin: bolting; cytokinin: division; ethylene: ripening; ABA: stomatal closure and dormancy
+# Breathing and Exchange of Gases
+Respiratory system|Conducting passages warm, clean and humidify air. Thin, vascular alveoli provide a large surface for diffusion.
+Breathing mechanics|Diaphragm contraction increases thoracic volume, lowering intrapulmonary pressure below atmospheric pressure.|Minute ventilation = tidal volume × breaths/min; VC = IRV + TV + ERV; TLC = VC + RV
+Gas exchange|Gases diffuse down partial-pressure gradients. CO₂ is more soluble than O₂ and diffuses readily across the respiratory membrane.
+Gas transport|Most O₂ travels bound to haemoglobin and most CO₂ as bicarbonate. High CO₂, acidity and temperature aid O₂ release.|About 97% of O₂ via haemoglobin; about 70% of CO₂ as bicarbonate
+Regulation|Medullary centres generate rhythm. CO₂ and resulting H⁺ changes strongly influence normal ventilation.
+Disorders|Asthma narrows airways; emphysema destroys alveolar walls and reduces exchange area. Occupational dust exposure can cause fibrosis.
+# Body Fluids and Circulation
+Blood|Red cells transport gases, white cells defend and platelets support clotting. ABO antigens are on red cells; corresponding antibodies are in plasma.|AB has A and B antigens; O has neither. Rh compatibility is assessed separately.
+Lymph|Lymph returns excess interstitial fluid and proteins to blood. Intestinal lacteals absorb dietary lipids.
+Cardiac cycle|The SA node initiates rhythm. AV valves close at the first sound; semilunar valves at the second.|Stroke volume = EDV−ESV; cardiac output = heart rate × stroke volume; 72/min × 70 mL ≈ 5 L/min
+Double circulation|Pulmonary and systemic circuits keep oxygenated and deoxygenated blood separate.|Right ventricle → lungs → left atrium; left ventricle → body → right atrium
+Regulation and ECG|Sympathetic input increases rate and force; parasympathetic input slows the heart.|P: atrial depolarisation; QRS: ventricular depolarisation; T: ventricular repolarisation
+Disorders|Coronary narrowing can limit myocardial oxygen delivery and cause angina. Heart failure means inadequate pumping, not necessarily cardiac arrest.
+# Excretory Products and their Elimination
+Human excretory system|The nephron consists of a renal corpuscle and tubule. The glomerulus filters blood into Bowman’s capsule.|Urine path: collecting ducts → renal pelvis → ureter → bladder → urethra
+Urine formation|Filtration, selective reabsorption and secretion determine final excretion.|Excreted amount = filtered − reabsorbed + secreted; typical GFR ≈ 125 mL/min ≈ 180 L/day
+Tubular functions|PCT reabsorbs most filtered nutrients and much salt and water. Descending limb loses water; ascending limb transports salt but resists water.
+Concentrating urine|The loop of Henle creates a medullary gradient; vasa recta help preserve it. Urea and NaCl contribute to the gradient.
+Hormonal control|ADH increases collecting-duct water permeability. Aldosterone increases sodium reabsorption. Atrial natriuretic factor counters volume expansion.
+Micturition|Bladder stretch initiates a neural reflex. Voluntary control acts through the external urethral sphincter.
+Other excretory routes|Lungs eliminate CO₂ and water; skin releases sweat; bile carries pigments and other wastes.
+Disorders|Uraemia involves retained nitrogenous wastes. Haemodialysis removes diffusible wastes while retaining cells and large proteins.
+# Locomotion and Movement
+Movement types|Leucocytes use amoeboid movement, airway epithelium uses cilia and skeletal muscles move bones.
+Muscle contraction|Ca²⁺ binds troponin, exposing actin sites. ATP enables myosin detachment and cycling.|During contraction: A band constant; I band and H zone shorten; Z lines approach.
+Skeleton|The axial skeleton supports the central body; the appendicular skeleton includes limbs and girdles.|Typical adult: 80 axial + 126 appendicular = 206 bones
+Joints|Fibrous joints allow little movement, cartilaginous joints limited movement and synovial joints free movement.|Shoulder: ball-and-socket; elbow: hinge; atlas–axis: pivot
+Disorders|Myasthenia gravis impairs neuromuscular transmission, osteoporosis lowers bone mass and gout involves urate crystal deposition.
+# Neural Control and Coordination
+Neural signalling|Receptors detect stimuli, neural circuits integrate information and effectors respond.
+Human neural system|The CNS comprises brain and spinal cord. Peripheral nerves carry afferent signals inward and efferent commands outward.
+Neuron and synapse|Na⁺ entry depolarises an axon; K⁺ exit aids repolarisation. Presynaptic calcium influx triggers transmitter release.|Myelinated axons conduct saltatorily between nodes of Ranvier.
+Central neural system|Match structures to functions: cerebrum for higher integration, hypothalamus for homeostasis, cerebellum for coordination and medulla for vital reflexes.
+# Chemical Coordination and Integration
+Endocrine signalling|Ductless glands secrete hormones into internal fluids. Only cells with appropriate receptors respond.
+Human endocrine glands|Pituitary tropic hormones regulate other glands. The posterior pituitary releases hypothalamic ADH and oxytocin.|Insulin lowers glucose; glucagon raises it. PTH raises blood calcium; thyroid hormones support metabolic activity.
+Other hormone sources|The heart, kidney and gut also secrete hormones.|Atrial natriuretic factor promotes sodium loss; erythropoietin promotes red-cell production; gastrin stimulates gastric secretion.
+Hormone action|Peptides generally signal through membrane receptors and second messengers. Steroid and thyroid hormones act through intracellular receptors.|Negative feedback: rising thyroid hormone suppresses TRH and TSH.

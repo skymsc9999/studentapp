@@ -1,0 +1,80 @@
+# Solutions
+Solution types|Identify the solvent by its role as the dissolving medium. Alloys can be solid solutions; air is a gas mixture.
+Concentration|Molarity uses solution volume; molality uses solvent mass. Temperature changes volume, not mass.|M = nsolute/Vsolution(L); m = nsolute/msolvent(kg); xᵢ = nᵢ/Σn
+Solubility|Gas solubility generally rises with pressure and falls with temperature. A larger Henry constant means lower solubility in this convention.|Henry: p = KH x
+Vapour pressure|For an ideal liquid mixture each volatile component contributes its mole fraction times pure vapour pressure.|Raoult: pᵢ = xᵢpᵢ°; Ptotal = Σpᵢ
+Nonideal mixtures|Weaker unlike attractions give positive deviation; stronger ones give negative deviation. Azeotropes boil without changing composition.|Ideal mixing: ΔHmix = 0 and ΔVmix = 0
+Colligative properties|For dilute solutions the particle count controls boiling elevation, freezing depression and osmotic pressure.|ΔTb = iKb m; ΔTf = iKf m; π = iMRT; ideal nonvolatile solute: (p°−p)/p° = xsolute
+Abnormal molar mass|Dissociation increases particle count; association decreases it.|i = expected molar mass / apparent molar mass; dissociation into ν particles: i = 1 + α(ν−1)
+# Electrochemistry
+Electrochemical cells|A galvanic cell converts spontaneous chemical change into electrical work. Electrolysis uses external energy.
+Galvanic cells|Electrons pass externally from anode to cathode. Salt-bridge ions preserve charge balance.|E°cell = E°red,cathode − E°red,anode; ΔG° = −nFE°cell
+Nernst equation|Use the reaction quotient for the balanced cell reaction. n counts electrons exchanged.|E = E° − (RT/nF) ln Q; at 298 K E ≈ E° − (0.05916/n)log₁₀ Q in volts
+Conductivity|Conductivity depends on carrier density and mobility. Molar conductivity generally increases on dilution.|G = 1/R; κ = Gl/A; Λm = 1000κ/C for κ in S/cm and C in mol/L
+Electrolysis|The deposited amount depends on charge passed and electrons per ion. Assume full current efficiency.|Q = It; mass = MIt/(nF); F ≈ 96485 C/mol electrons
+Batteries|Primary cells are not designed for recharging. Secondary cells reverse their overall discharge reaction on charging.|Lead accumulator discharge: Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄ + 2H₂O
+Fuel cells|Continuously supplied reactants generate electrical energy. Hydrogen–oxygen cells produce water.|2H₂ + O₂ → 2H₂O
+Corrosion|At anodic sites iron oxidises; dissolved oxygen is reduced at cathodic sites. Sacrificial zinc protects iron.|Fe → Fe²⁺ + 2e⁻
+# Chemical Kinetics
+Reaction rate|Divide concentration changes by balanced coefficients. Reactant disappearance carries a minus sign.|aA → bB: rate = −(1/a)d[A]/dt = (1/b)d[B]/dt
+Order and rate law|Determine orders experimentally, not from the overall stoichiometry. Molecularity refers to an elementary step.|r = k[A]ᵐ[B]ⁿ; order = m+n; units of k = concentration^(1−order)/time
+Zero order|Concentration falls linearly with time; half-life grows with initial concentration.|[A] = [A]₀−kt; t½ = [A]₀/(2k)
+First order|A constant fraction disappears per unit time. Half-life is independent of initial concentration.|k = (2.303/t)log₁₀([A]₀/[A]); t½ = 0.693/k
+Temperature dependence|A catalyst provides a lower activation barrier without changing equilibrium. Use absolute temperature.|k = A exp(−Ea/RT); ln(k₂/k₁) = (Ea/R)(1/T₁−1/T₂)
+Collision theory|Effective collisions require enough energy and suitable orientation. Higher collision frequency alone does not guarantee reaction.
+# The d- and f-Block Elements
+Position|Transition elements have an incomplete d subshell in the atom or a common cation. Zn, Cd and Hg are standard d-block exceptions.
+Configuration|Remove outer ns electrons before (n−1)d when making cations. Count remaining d electrons before predicting magnetism.|Fe²⁺ is 3d⁶; Fe³⁺ is 3d⁵
+Transition properties|Similar ns and d energies allow multiple oxidation states. Unpaired electrons cause paramagnetism; many colours arise from d–d transitions.|Spin-only μ = √[n(n+2)] BM for n unpaired electrons
+Oxidants|Permanganate and dichromate are strong oxidants in acid. Their electron counts depend on the reduction product.|Acidic medium: MnO₄⁻ → Mn²⁺ accepts 5e⁻; Cr₂O₇²⁻ → 2Cr³⁺ accepts 6e⁻
+Lanthanoids|Poor shielding by 4f electrons causes a gradual decrease in ionic radius across the series.|Common oxidation state +3; Zr and Hf have similar radii.
+Actinoids|All are radioactive. Comparable 5f, 6d and 7s energies yield more variable oxidation states than in lanthanoids.
+# Coordination Compounds
+Werner’s theory|Primary valency corresponds to oxidation state; secondary valency describes coordination number and geometry.
+Ligands and denticity|Count donor atoms, not ligand molecules. A bidentate ligand occupies two sites.|[Co(en)₃]³⁺: three ligands, coordination number 6
+Nomenclature|Name ligands alphabetically before the metal. Use a Roman numeral for metal oxidation state and an -ate ending for anionic complexes.|Metal oxidation state = complex charge − sum of ligand charges
+Isomerism|Linkage isomers use different donor atoms; geometric isomers differ in placement; optical isomers are nonsuperimposable mirror images.|Square-planar MA₂B₂: cis and trans; octahedral MA₃B₃: fac and mer
+Bonding and geometry|Four-coordinate complexes can be square planar or tetrahedral. Six-coordinate complexes are often octahedral.|[Ni(CN)₄]²⁻ diamagnetic square planar; [NiCl₄]²⁻ paramagnetic tetrahedral
+Crystal field|In octahedral fields t₂g lies below eg. Larger splitting relative to pairing energy favours low spin for d⁴–d⁷.|Orbital contribution = (−0.4nt₂g + 0.6neg)Δₒ
+Applications|Chelating ligands bind through several donor sites. EDTA binds metal ions in hardness estimation; haem contains iron.
+# Haloalkanes and Haloarenes
+Classification|Classify alkyl halides by substitution at the carbon bearing halogen. Aryl halides have X directly bonded to the aromatic ring.
+Naming|Use fluoro-, chloro-, bromo- and iodo- as prefixes. Benzyl chloride and chlorobenzene have different attachment sites.|Benzyl chloride C₆H₅CH₂Cl; chlorobenzene C₆H₅Cl
+C–X bond|The carbon is electrophilic. Bond strength generally falls down the halogen group.|Typical alkyl leaving-group ability: I⁻ > Br⁻ > Cl⁻ ≫ F⁻
+Haloalkane preparation|Alcohol substitution replaces OH by halogen. Thionyl chloride gives gaseous by-products.|ROH + SOCl₂ → RCl + SO₂ + HCl
+Haloarene preparation|Electrophilic halogenation replaces a ring H. Diazonium substitution provides another route.|Sandmeyer: ArN₂⁺ with CuCl or CuBr → ArCl or ArBr + N₂
+Physical properties|Haloalkanes generally dissolve poorly in water. For isomers, branching tends to reduce boiling point.
+Substitution and elimination|SN1 proceeds via a carbocation; SN2 gives backside inversion. Aryl C–X bonds resist ordinary substitution.|SN1 rate = k[RX]; SN2 rate = k[RX][Nu]; aqueous KOH favours substitution, hot alcoholic KOH elimination
+Polyhalogen compounds|CFCs contribute to ozone loss; persistent pesticides such as DDT can accumulate through food chains.
+# Alcohols, Phenols and Ethers
+Classification|An alcohol has OH on saturated carbon; phenol has OH directly on an aromatic ring; ethers bridge two carbon groups.|ROH; ArOH; R–O–R′
+Naming|Use -ol for alcohols and alkoxy prefixes for ethers. Number the principal OH group preferentially.
+Structure and acidity|Alcohols and phenols hydrogen-bond. Resonance stabilises phenoxide more than alkoxide.|Phenol is more acidic than ethanol; electron-withdrawing ring groups generally increase acidity.
+Alcohol preparation and reactions|Reduction of aldehydes gives primary alcohols; ketones give secondary alcohols. Oxidation reverses this pattern.|Primary alcohol → aldehyde → acid; secondary alcohol → ketone
+Phenol reactions|OH activates ortho and para positions. Bromine water produces a white precipitate.|Phenol + 3Br₂ → 2,4,6-tribromophenol + 3HBr
+Ether reactions|Williamson synthesis works best with a primary alkyl halide. Strong HI can cleave an alkyl–oxygen bond.|RONa + R′X → ROR′ + NaX
+# Aldehydes, Ketones and Carboxylic Acids
+Carbonyl structure|The planar sp² carbonyl carbon is electrophilic. Aldehydes are generally less hindered than ketones.|Aldehyde RCHO; ketone RCOR′
+Carbonyl preparation|Controlled oxidation of primary alcohols gives aldehydes. Secondary alcohol oxidation gives ketones.|Rosenmund reduction: RCOCl → RCHO with H₂ and poisoned Pd/BaSO₄
+Physical properties|Carbonyl compounds accept hydrogen bonds from water but lack an O–H donor. Comparable alcohols usually boil higher.
+Carbonyl reactions|Nucleophiles attack carbonyl carbon. Tollens’ reagent usually distinguishes aldehydes from simple ketones.|Aldol requires α-H; Cannizzaro uses aldehydes without α-H; methyl ketones give yellow CHI₃ in the iodoform test.
+Carboxyl group|Resonance distributes the negative charge of carboxylate over both oxygens, stabilising the conjugate base.|Acidity generally: carboxylic acid > phenol > alcohol
+Acid preparation|Oxidise primary alcohols or aldehydes, hydrolyse nitriles, or carboxylate a Grignard reagent followed by acidic workup.|RMgX + CO₂ then H₃O⁺ → RCOOH
+Acid physical properties|Hydrogen-bonded dimers account for unusually high boiling points and association in nonpolar solvents.
+Acid reactions|Carboxylic acids release carbon dioxide with bicarbonate and esterify with alcohol under acid catalysis.|RCOOH + R′OH ⇌ RCOOR′ + H₂O
+# Amines
+Structure|A simple amine nitrogen has a lone pair and pyramidal geometry. Delocalisation reduces lone-pair availability.
+Classification|Count carbon groups attached directly to nitrogen, not branches on the neighbouring carbon.|Primary RNH₂; secondary R₂NH; tertiary R₃N
+Naming|Use -amine as suffix and N- for substituents on nitrogen.
+Preparation|Nitro reduction gives amines. Hofmann bromamide degradation removes the amide carbonyl carbon.|RCONH₂ → RNH₂ with Br₂/NaOH
+Physical properties|Primary and secondary amines form intermolecular N–H hydrogen bonds; tertiary amines cannot donate them.
+Basicity and tests|Aniline is less basic than typical alkylamines because of resonance. Solvation affects aqueous basicity order.|Kb = [RNH₃⁺][OH⁻]/[RNH₂]; only primary amines give the carbylamine test.
+Diazotisation|Primary aromatic amines react with nitrous acid in cold acidic solution to form diazonium salts.|ArNH₂ + NaNO₂ + 2HCl → ArN₂⁺Cl⁻ + NaCl + 2H₂O at 273–278 K
+Diazonium reactions|Loss of nitrogen enables substitution. Coupling with activated aromatic rings gives coloured azo compounds.|Azo linkage: Ar–N=N–Ar′
+# Biomolecules
+Carbohydrates|Glucose is an aldohexose and fructose a ketohexose. Free anomeric centres enable reducing behaviour.|Maltose and lactose are reducing; sucrose is nonreducing. Glucose and fructose: C₆H₁₂O₆.
+Proteins|Amino acids form peptide bonds by condensation. Denaturation disrupts higher structure, usually not peptide sequence.|One linear chain of n amino acids has n−1 peptide bonds.
+Enzymes|Biological catalysts lower activation energy and show substrate specificity. Temperature and pH affect shape and activity.
+Vitamins|Fat-soluble vitamins can accumulate. Associate deficiencies with their symptoms.|Fat soluble A, D, E, K; water soluble B group and C. A: night blindness; D: rickets; C: scurvy.
+Nucleic acids|A nucleoside is base plus sugar; adding phosphate gives a nucleotide. DNA contains deoxyribose and thymine, RNA ribose and uracil.|Double-stranded DNA: A = T and G = C
+Hormones|Hormones signal at low concentrations through specific receptors. Insulin lowers blood glucose; glucagon raises it.
