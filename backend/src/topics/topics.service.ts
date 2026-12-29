@@ -1,9 +1,9 @@
 import { Injectable, Logger, OnModuleInit } from '@nestjs/common';
 import { readdir, readFile, writeFile, access } from 'node:fs/promises';
 import { constants } from 'node:fs';
-import { join, resolve } from 'node:path';
+import { join } from 'node:path';
 import { extractText } from 'unpdf';
-import { BOOKS, CHAPTER_FILE_RE, chapterFromFile } from '../books.js';
+import { ASSETS_DIR, BOOKS, CHAPTER_FILE_RE, chapterFromFile } from '../books.js';
 import {
   chapterNumberFromFile,
   parseChapterText,
@@ -47,7 +47,6 @@ export interface LibraryTopicsResult {
   books: LibraryBook[];
 }
 
-const ASSETS_DIR = resolve(process.cwd(), 'assets');
 const CACHE_FILE = join(ASSETS_DIR, 'topics.json');
 const LIBRARY_CACHE_FILE = join(ASSETS_DIR, 'topics-library.json');
 const TITLES_FILE = join(ASSETS_DIR, 'pdf-titles.json');
