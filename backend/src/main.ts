@@ -8,4 +8,8 @@ async function bootstrap() {
   app.enableCors({ origin: 'http://localhost:5173' });
   await app.listen(process.env.PORT ?? 3000);
 }
-await bootstrap();
+// Hostinger loads this entry with require(), which cannot await an ESM module.
+bootstrap().catch((error: unknown) => {
+  console.error('Backend startup failed:', error);
+  process.exit(1);
+});
