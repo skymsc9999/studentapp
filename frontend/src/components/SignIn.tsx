@@ -279,6 +279,7 @@ export default function SignIn({ onLogin }: Props) {
             </Button>
           </Box>
 
+          {import.meta.env.DEV && <>
           <Divider sx={{ my: 4 }}>
             <Typography variant="caption" color="text.secondary">
               DEMO ACCESS
@@ -298,6 +299,7 @@ export default function SignIn({ onLogin }: Props) {
               </Typography>
             </CardContent>
           </Card>
+          </>}
         </Box>
       </Box>
     </Box>
