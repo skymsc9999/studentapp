@@ -4,7 +4,7 @@ import {
   NotFoundException,
 } from '@nestjs/common';
 import { InjectDrizzle } from '@nestjs/drizzle';
-import type Database from 'better-sqlite3';
+import type { db } from '../database/database.module.js';
 
 export const istDay = (date = new Date()) =>
   new Date(date.getTime() + 330 * 60000).toISOString().slice(0, 10);
@@ -38,9 +38,10 @@ type Body = Record<string, unknown>;
 
 @Injectable()
 export class StudyService {
-  private readonly sql: Database.Database;
-  constructor(@InjectDrizzle() db: { $client: Database.Database }) {
-    this.sql = db.$client;
+  constructor(@InjectDrizzle() private readonly database: typeof db) {}
+
+  private get sql() {
+    return this.database.$client;
   }
 
   overview(user: number) {
@@ -49,8 +50,7 @@ export class StudyService {
       .prepare(
         "SELECT value FROM settings WHERE key IN (?, 'daily_hours') ORDER BY key='daily_hours' LIMIT 1",
       )
-      .pluck()
-      .get(`goal:${user}`);
+      .get(`goal:${user}`)?.value;
     const chapters = this.sql
       .prepare(
         `
@@ -171,7 +171,7 @@ export class StudyService {
 
   update(user: number, chapter: number, body: Body) {
     const id = this.chapter(chapter);
-    this.sql.transaction(() => {
+    this.database.transaction(() => {
       if (body?.complete === true) return this.schedule(user, id, istDay());
       const confidence =
         body?.confidence === undefined ? null : integer(body.confidence, 1, 5);
@@ -184,7 +184,7 @@ export class StudyService {
         ON CONFLICT(user_id,chapter_id) DO UPDATE SET confidence_rating=coalesce(?,confidence_rating),pyqs_solved=pyqs_solved+?`,
         )
         .run(user, id, confidence, pyqs, confidence, pyqs);
-    })();
+    });
   }
 
   private log(
@@ -226,7 +226,7 @@ export class StudyService {
     const type = body.activity;
     if (type !== 'Active' && type !== 'Passive')
       throw new BadRequestException('Invalid activity');
-    this.sql.transaction(() => {
+    this.database.transaction(() => {
       const inserted = this.log(
         user,
         id,
@@ -236,22 +236,21 @@ export class StudyService {
         `focus:${start.toISOString()}`,
       );
       if (inserted && body.complete === true) this.schedule(user, id, istDay());
-    })();
+    });
   }
 
   review(user: number, id: number) {
-    this.sql.transaction(() => {
+    this.database.transaction(() => {
       const chapter = this.sql
         .prepare(
           `UPDATE revision_queue SET status='Completed'
         WHERE id=? AND user_id=? AND due_date<=? AND status!='Completed' RETURNING chapter_id`,
         )
-        .pluck()
-        .get(id, user, istDay());
+        .get(id, user, istDay())?.chapter_id;
       if (typeof chapter !== 'number')
         throw new BadRequestException('Review not due or already completed');
       this.log(user, chapter, new Date(), 30, 'Active', `revision:${id}`);
-    })();
+    });
   }
 
   goal(user: number, hours: unknown) {

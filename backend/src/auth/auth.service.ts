@@ -1,14 +1,13 @@
 import { Injectable, OnModuleInit, UnauthorizedException } from '@nestjs/common';
 import { InjectDrizzle } from '@nestjs/drizzle';
 import { eq } from 'drizzle-orm';
-import type { BetterSQLite3Database } from 'drizzle-orm/better-sqlite3';
+import type { NodeSQLiteDatabase } from 'drizzle-orm/node-sqlite';
 import { randomUUID } from 'node:crypto';
 import { users, sessions } from '../database/schema.js';
-import * as schema from '../database/schema.js';
 import { hashPassword, verifyPassword } from './password.js';
 import { LoginDto, LoginResponse, User } from './auth.types.js';
 
-type Db = BetterSQLite3Database<typeof schema>;
+type Db = NodeSQLiteDatabase;
 
 @Injectable()
 export class AuthService implements OnModuleInit {

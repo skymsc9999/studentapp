@@ -42,9 +42,9 @@ describe('PlanService', () => {
     const { service, db } = makeService();
     db.insert(settings).values({key:'goal:1',value:'8.25'}).run();
     service.generatePlan(1);
-    const totals = db.$client.prepare('SELECT sum(minutes) AS mins FROM timetable_entries GROUP BY date').pluck().all();
+    const totals = db.$client.prepare('SELECT sum(minutes) AS mins FROM timetable_entries GROUP BY date').all().map(row=>row.mins);
     expect(new Set(totals)).toEqual(new Set([495]));
-    expect(db.$client.prepare("SELECT minutes FROM timetable_entries WHERE note='mock:full-length'").pluck().get()).toBe(200);
+    expect(db.$client.prepare("SELECT minutes FROM timetable_entries WHERE note='mock:full-length'").get()?.minutes).toBe(200);
   });
   it('returns config and summary', () => {
     const { service } = makeService();

@@ -1,21 +1,19 @@
 import { Global, Module, OnModuleInit } from '@nestjs/common';
 import { DrizzleModule } from '@nestjs/drizzle';
-import Database from 'better-sqlite3';
-import { drizzle } from 'drizzle-orm/better-sqlite3';
+import { DatabaseSync } from 'node:sqlite';
+import { drizzle } from 'drizzle-orm/node-sqlite';
 import { mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
-import * as schema from './schema.js';
 import { CHAPTER_SEEDS, SUBJECT_SEEDS } from './seeds.js';
 import { STUDY_SCHEMA } from './study-schema.js';
 
-const dbPath = resolve(process.cwd(), 'data', 'app.db');
+const dbPath = resolve(process.env.DATABASE_PATH || 'data/app.db');
 mkdirSync(dirname(dbPath), { recursive: true });
 
-const sqlite = new Database(dbPath);
-sqlite.pragma('journal_mode = WAL');
-sqlite.pragma('foreign_keys = ON');
+const sqlite = new DatabaseSync(dbPath);
+sqlite.exec('PRAGMA busy_timeout = 5000; PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON;');
 
-export const db = drizzle(sqlite, { schema });
+export const db = drizzle({ client: sqlite });
 
 const CREATE_TABLES = `
 CREATE TABLE IF NOT EXISTS users (
@@ -111,7 +109,7 @@ export class DatabaseModule implements OnModuleInit {
     const insertChapter = sqlite.prepare(
       'INSERT INTO chapters (subject_id, title, order_index) VALUES (?, ?, ?)',
     );
-    const tx = sqlite.transaction(() => {
+    db.transaction(() => {
       for (const s of SUBJECT_SEEDS) {
         const { lastInsertRowid } = insertSubject.run(s.name, s.orderIndex);
         const titles = CHAPTER_SEEDS[s.name] ?? [];
@@ -120,7 +118,6 @@ export class DatabaseModule implements OnModuleInit {
         );
       }
     });
-    tx();
     this.seedSettings();
   }
 
@@ -130,10 +127,9 @@ export class DatabaseModule implements OnModuleInit {
       .get() as { c: number };
     if (count.c > 0) return;
     const insert = sqlite.prepare('INSERT INTO settings (key, value) VALUES (?, ?)');
-    const tx = sqlite.transaction(() => {
+    db.transaction(() => {
       insert.run('exam_date', '2027-05-02'); // expected NEET 2027 date
       insert.run('daily_hours', '14');
     });
-    tx();
   }
 }

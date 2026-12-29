@@ -1,10 +1,9 @@
-import Database from 'better-sqlite3';
-import { drizzle } from 'drizzle-orm/better-sqlite3';
-import * as schema from '../database/schema.js';
+import { DatabaseSync } from 'node:sqlite';
+import { drizzle } from 'drizzle-orm/node-sqlite';
 import { STUDY_SCHEMA } from '../database/study-schema.js';
 
 export function makeTestDb() {
-  const sqlite = new Database(':memory:');
+  const sqlite = new DatabaseSync(':memory:');
   sqlite.exec(`
     CREATE TABLE users (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -72,5 +71,5 @@ export function makeTestDb() {
     );
   `);
   sqlite.exec(STUDY_SCHEMA);
-  return drizzle(sqlite, { schema });
+  return drizzle({ client: sqlite });
 }

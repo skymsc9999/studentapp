@@ -1,12 +1,11 @@
 import { Injectable, NotFoundException, OnModuleInit } from '@nestjs/common';
 import { InjectDrizzle } from '@nestjs/drizzle';
 import { eq } from 'drizzle-orm';
-import type { BetterSQLite3Database } from 'drizzle-orm/better-sqlite3';
+import type { NodeSQLiteDatabase } from 'drizzle-orm/node-sqlite';
 import { students } from '../database/schema.js';
 import type { CreateStudentDto, Student } from './students.types.js';
-import * as schema from '../database/schema.js';
 
-type Db = BetterSQLite3Database<typeof schema>;
+type Db = NodeSQLiteDatabase;
 
 @Injectable()
 export class StudentsService implements OnModuleInit {

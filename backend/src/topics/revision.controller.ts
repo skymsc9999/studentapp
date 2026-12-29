@@ -11,7 +11,7 @@ import {
 } from '@nestjs/common';
 import { InjectDrizzle } from '@nestjs/drizzle';
 import { eq } from 'drizzle-orm';
-import type { BetterSQLite3Database } from 'drizzle-orm/better-sqlite3';
+import type { NodeSQLiteDatabase } from 'drizzle-orm/node-sqlite';
 import { AuthGuard } from '../auth/auth.guard.js';
 import * as schema from '../database/schema.js';
 
@@ -28,7 +28,7 @@ const count = (n: unknown): n is number =>
 @UseGuards(AuthGuard)
 export class RevisionController {
   constructor(
-    @InjectDrizzle() private readonly db: BetterSQLite3Database<typeof schema>,
+    @InjectDrizzle() private readonly db: NodeSQLiteDatabase,
   ) {}
 
   @Get()
