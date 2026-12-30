@@ -255,13 +255,14 @@ export const api = {
       method: 'PATCH',
       body: JSON.stringify(patch),
     }),
-  async getPdfObjectUrl(file: string): Promise<string> {
+  async getPdf(file: string, signal: AbortSignal): Promise<Blob> {
     const res = await fetch(`${API_URL}/pdf/file/${file}`, {
+      signal,
       headers: token ? { Authorization: `Bearer ${token}` } : {},
     });
     if (!res.ok) {
       throw new Error(`Failed to load PDF: ${res.status}`);
     }
-    return URL.createObjectURL(await res.blob());
+    return res.blob();
   },
 };

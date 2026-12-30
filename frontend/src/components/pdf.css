@@ -1,0 +1,76 @@
+.pdf-reader {
+  display:flex;
+  gap:14px;
+  height:calc(100dvh - 135px);
+  min-height:360px;
+  font: 500 14px/1.4 'DM Sans Variable',sans-serif;
+  color:var(--ink,#191d25);
+}
+.pdf-reader aside, .pdf-view {
+  background:var(--paper,white);
+  border:1px solid var(--line,#e5e7ec);
+  border-radius:14px;
+  overflow:hidden;
+}
+.pdf-reader aside {flex:0 0 268px;overflow:auto}
+.pdf-view {flex:1;min-width:0;display:flex;flex-direction:column;position:relative;}
+.pdf-heading,.pdf-tools,.pdf-controls {
+  display:flex;align-items:center;gap:5px;padding:4px 10px;flex:none;
+}
+.pdf-heading {padding-block:8px;border-bottom:1px solid var(--line,#eee)}
+.pdf-heading div {min-width:0;flex:1}
+.pdf-heading strong,.pdf-heading small {display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pdf-heading small {color:var(--muted,#596475);font-weight:600}
+.pdf-heading strong {font-size:16px}
+.pdf-tools {flex-wrap:wrap;gap:0}
+.pdf-controls {font-variant-numeric:tabular-nums;}
+.pdf-reader .MuiIconButton-root {width:42px;height:42px;}
+.pdf-reader .MuiIconButton-root svg {font-size:21px}
+.pdf-controls input,.pdf-controls button:not(.MuiIconButton-root) {
+  border:0;border-radius:8px;background:var(--bg,#f3f5f9);text-align:center;
+  font:inherit;font-weight:700;color:inherit;padding:6px 3px;width:50px;
+}
+.pdf-controls input {width:38px;font-size:16px;}
+.pdf-controls button {cursor:pointer}
+.pdf-scroll {
+  overflow:auto;overscroll-behavior:contain;flex:1;min-height:0;
+  background:#dce0e6;touch-action:pan-x pan-y;overflow-anchor:none;
+}
+.pdf-paper {position:relative;margin:auto;transform-origin:top left;box-shadow:0 2px 15px #16274122;}
+.pdf-content canvas {display:block;width:100%;height:100%;}
+.pdf-content,.pdf-text {position:absolute;inset:0;}
+.pdf-status {display:grid;place-items:center;flex:1}
+.pdf-scroll .pdf-status {position:absolute;inset:50% 0 auto;z-index:1}
+.pdf-night .pdf-scroll {background:#141619}
+.pdf-night canvas {filter:invert(.92) hue-rotate(180deg)}
+.pdf-ink {position:absolute;background:#ffce0066;pointer-events:none;}
+.pdf-full {position:fixed;inset:0;height:100dvh;min-height:0;z-index:1250;background:var(--paper,#fff);padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.pdf-full .pdf-view {border:0;border-radius:0}
+body:has(.pdf-full) {overflow:hidden}
+/* PDF.js supplies each text run's transform and font metrics. */
+.pdf-text {
+  overflow:clip;line-height:1;letter-spacing:normal;word-spacing:normal;text-align:initial;
+  -webkit-text-size-adjust:none;text-size-adjust:none;forced-color-adjust:none;
+  --min-font-size:1;
+  --text-scale-factor:calc(var(--total-scale-factor) * var(--min-font-size));
+}
+.pdf-text :is(span,br) {
+  position:absolute;color:transparent;white-space:pre;cursor:text;
+  transform-origin:0 0;-webkit-user-select:text;user-select:text;
+  font-size:calc(var(--text-scale-factor) * var(--font-height,0));
+  transform:rotate(var(--rotate,0deg)) scaleX(var(--scale-x,1)) scale(calc(1 / var(--min-font-size)));
+}
+.pdf-text .markedContent {display:contents}
+.pdf-text .pdf-hit {background:#ff99546b}
+.pdf-text ::selection {background:#6c81ef55}
+@media(max-width:600px){
+  .pdf-reader:not(.pdf-full) {height:calc(100dvh - 108px);margin-inline:-7px}
+  .pdf-tools {justify-content:space-evenly}
+  .pdf-heading,.pdf-tools,.pdf-controls {padding-inline:4px;gap:1px}
+  .pdf-reader .MuiIconButton-root {width:clamp(35px,11vw,44px);height:42px;}
+}
+@media(max-height:500px){
+  .pdf-full .pdf-heading {padding-block:0}
+  .pdf-full .pdf-heading small {display:none}
+  .pdf-full .pdf-tools,.pdf-full .pdf-controls {padding-block:0}
+}

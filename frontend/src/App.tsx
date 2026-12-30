@@ -5,6 +5,7 @@ import type { User } from './api';
 import DashboardLayout from './components/DashboardLayout';
 import type { Page } from './components/DashboardLayout';
 import PdfPage from './components/PdfPage';
+import { PdfClock, PdfStudyTools } from './components/PdfStudy';
 import SignIn from './components/SignIn';
 import StudentsPage from './components/StudentsPage';
 import { StudyProvider } from './components/StudyProvider';
@@ -76,7 +77,15 @@ function App() {
               <SheetsPage selected={sheet} onSelect={setSheet} />
             </Suspense>
           )}
-          {page === 'pdf' && <PdfPage />}
+          {page === 'pdf' && (
+            <PdfPage
+              userId={user.id}
+              tools={(file, p, quote) => (
+                <PdfStudyTools userId={user.id} file={file} page={p} quote={quote} />
+              )}
+              timer={(file) => <PdfClock userId={user.id} file={file} />}
+            />
+          )}
         </DashboardLayout>
       </StudyProvider>
     </>
